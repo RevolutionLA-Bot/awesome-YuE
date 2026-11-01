@@ -4,10 +4,10 @@
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
  "total_repos": 77,
  "totals": {
-  "green": 62,
+  "green": 63,
   "yellow": 2,
   "red": 12,
-  "unknown": 1
+  "unknown": 0
  },
  "entries": [
   {
@@ -124,10 +124,11 @@
   },
   {
    "repo": "deadjoe/yue2-groove-pinokio",
-   "tier": "unknown",
-   "pushed_at": null,
+   "tier": "green",
+   "pushed_at": "2026-10-25T22:16:54Z",
    "archived": false,
-   "stale": true
+   "renamed_to": "deadjoe/yue2-groove-pinokio",
+   "stale": false
   },
   {
    "repo": "deadjoe/yue2_groove",
