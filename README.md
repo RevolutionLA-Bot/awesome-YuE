@@ -24,6 +24,7 @@ YuE（乐）是 [m-a-p](https://github.com/multimodal-art-projection) 团队开�
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
 > 📊 **收录 99 条（78 个 GitHub 项目 + 模型权重/教程/云服务）** · 最近更新见 [提交历史](https://github.com/RevolutionLA/awesome-YuE/commits/main) · 链接有效性由 [每周自动巡检](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml) 守护
+> 🫀 项目活性（77 个 GitHub 仓库参与分级）：🟢 62 · 🟡 2 · 🔴 12 · ⚪ 1 · 巡检 2026-11-01 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 收录标准与提交方式见 [贡献指南](CONTRIBUTING.md)。分类排序大致按热度/活跃度，仅供浏览参考。
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
 
@@ -70,6 +71,8 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | 不想装 Python 环境 | [audio.cpp](https://github.com/0xShug0/audio.cpp) 或 [yue2.cpp](https://github.com/engival/yue2.cpp) — C++ 运行时 + GGUF，无需 Python |
 
 > 显存不够？直接翻到 [量化与推理加速](#-量化与推理加速-quantization--acceleration)；想系统了解写法，看 [教程与最佳实践](#-教程与最佳实践-tutorials--best-practices)。
+>
+> 📐 本表位序依据 [Quick Picks 位序规则](CONTRIBUTING.md#-quick-picks-位序规则--position-rules)：按到达成本排序，维护者 own 的项目不因所有权获得位序豁免。
 
 ---
 

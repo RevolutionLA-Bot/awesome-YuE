@@ -21,6 +21,16 @@ Thanks for your interest in contributing to **Awesome YuE**! This repo curates t
 - 空仓库、纯占位项目；
 - 违反开源精神或含恶意内容的项目。
 
+## 📐 Quick Picks 位序规则 · Position Rules
+
+1. **按到达成本排序**：零安装在线体验 > 开箱即用的本地安装 > 需要自行配置的方案——读者最先看到的行，是 TA 听到第一首歌最快的那条路；
+2. **维护者 own 的项目不因所有权获得位序豁免**：它出现在某一行，只是规则作用在它身上的结果；规则变更或位序调整必须在 commit message 中引用受影响的具体规则条款；
+3. 规则本身保持三条以内，改规则比改位序需要更谨慎——位序是规则的推论，不是观点。
+
+1. **Ordered by time-to-first-song**: zero-install online demo > out-of-the-box local install > configuration required — the first row a reader sees is the fastest route to their first song;
+2. **Projects owned by the maintainer get no positional exemption based on ownership**: they appear on a row only as a consequence of rule 1; any rule change or reordering must cite the affected rule in the commit message;
+3. The rules stay at three items — changing a rule takes more care than changing a position, because order is a consequence of the rules, not an opinion.
+
 ## 📝 提交方式 · How to Contribute
 
 ### 方式一：Issue（推荐新手）
@@ -65,6 +75,11 @@ Thanks for your interest in contributing to **Awesome YuE**! This repo curates t
 ## 🧹 维护约定 · Maintenance
 
 - 每季度巡检一次链接有效性；
+- **活性分级 · Liveness tiers**（每周 workflow 自动产出 `docs/liveness-report.json`）：
+  - 🟢 最近 6 个月内有 push；🟡 6–18 个月；🔴 超过 18 个月或已归档；API 拿不到记 `unknown`（限流降级，沿用上次标记并打 warning）；
+  - 分级阈值以本节为准——`scripts/liveness.py` 与 README 统计行都是它的执行结果，改阈值只改这里；
+  - **标记描述的是活跃度，不是推荐度**：慢工出细活的仓库（如半年一更的量化运行时）落在 🟡 不代表它不好；
+  - 🔴 条目不自动删除——删除是维护者决策，标记是机器决策；🔴 条目欢迎提交接替者；
 - 已删除 / 长期失修（>1 年无活动且无替代）的条目会移入文末「归档」或直接移除并注明原因；
 - 重大生态变化（如 YuE3 发布）会开 Roadmap Issue 收集意见。
 

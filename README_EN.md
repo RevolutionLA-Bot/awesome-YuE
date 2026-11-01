@@ -18,6 +18,7 @@
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
 > 📊 **99 entries (78 GitHub projects + model weights, tutorials and hosted services)** · Recent changes in [commit history](https://github.com/RevolutionLA/awesome-YuE/commits/main) · Link health guarded by a [weekly automated check](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml)
+> 🫀 Project liveness (77 GitHub repos): 🟢 62 · 🟡 2 · 🔴 12 · ⚪ 1 · checked 2026-11-01 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
 
 ---
@@ -63,6 +64,8 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | Don't want a Python env | [audio.cpp](https://github.com/0xShug0/audio.cpp) or [yue2.cpp](https://github.com/engival/yue2.cpp) — C++ runtime + GGUF, no Python required |
 
 > Short on VRAM? Jump to [Quantization & Acceleration](#-quantization--acceleration). Want the prompt recipes? See [Tutorials & Best Practices](#-tutorials--best-practices).
+>
+> 📐 Row order follows the [Quick Picks position rules](CONTRIBUTING.md#-quick-picks-位序规则--position-rules): ordered by time-to-first-song; projects owned by the maintainer get no positional exemption based on ownership.
 
 ---
 
