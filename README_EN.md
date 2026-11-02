@@ -17,7 +17,7 @@
 
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
-> 📊 **99 entries (78 GitHub projects + model weights, tutorials and hosted services)** · Recent changes in [commit history](https://github.com/RevolutionLA/awesome-YuE/commits/main) · Link health guarded by a [weekly automated check](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml)
+> 📊 **99 entries (78 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://github.com/RevolutionLA/awesome-YuE/commits/main) · Link health guarded by a [weekly automated check](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml)
 > 🫀 Project liveness (77 GitHub repos): 🟢 63 · 🟡 2 · 🔴 12 · ⚪ 0 · checked 2026-11-01 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
 
@@ -35,6 +35,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - [Music Production Toolchain](#️-music-production-toolchain)
 - [Cloud & Serving](#️-cloud--serving)
 - [Tutorials & Best Practices](#-tutorials--best-practices)
+- [Archive](#-archive)
 - [Related Projects](#-related-projects)
 - [Community](#-community)
 - [Contributing](#-contributing)
@@ -54,7 +55,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | 24GB+ VRAM, best quality | [Official YuE2 BF16](https://github.com/multimodal-art-projection/YuE) + [official Skill](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) |
 | 12–16GB VRAM | [YuE2 Q8 GGUF](https://huggingface.co/audio-cpp/Yue2-3B-GGUF) (audio.cpp) or [Serveurperso Q8 set](https://huggingface.co/Serveurperso/YuE2-GGUF) (yue2.cpp) |
 | 8GB VRAM | [YuE2 Q4/Q8 GGUF](https://huggingface.co/audio-cpp/Yue2-3B-GGUF) + [audio.cpp](https://github.com/0xShug0/audio.cpp) / [yue2.cpp](https://github.com/ServeurpersoCom/yue2.cpp); community reports 8–9GB is enough |
-| 8GB and YuE1 only | [deepbeepmeep/YuEGP](https://github.com/deepbeepmeep/YuEGP) or [joeljuvel/YuE-UI](https://github.com/joeljuvel/YuE-UI) (YuE1 only, cannot load YuE2) |
+| 8GB and YuE1 only | [deepbeepmeep/YuEGP](https://github.com/deepbeepmeep/YuEGP) or [joeljuvel/YuE-UI](https://github.com/joeljuvel/YuE-UI) (YuE1 only, cannot load YuE2; both went quiet in early 2025 and are [archived](#-archive), still usable offline for legacy work) |
 | Mac (Apple Silicon) | [vanch007/mlx-Yue](https://github.com/vanch007/mlx-Yue) or [arinltte/YuE2Mac](https://github.com/arinltte/YuE2Mac); or [audio.cpp](https://github.com/0xShug0/audio.cpp) Metal |
 | iPhone, fully local | [PocketAnthem](https://apps.apple.com/us/app/pocketanthem/id6815755463) — YuE2-3B runs entirely on-device via MLX |
 | Android, fully local | [Killa YuE](https://github.com/JackKnifeAI/killa-yue) — YuE2 on a phone (experimental; Snapdragon GPU / CPU) |
@@ -111,20 +112,11 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [lvxworld/lux-in-music](https://github.com/lvxworld/lux-in-music) | Local song studio on Apple Silicon via audio.cpp: Vibe style references, stem mixer, section editing | macOS Apple Silicon | MIT |
 | [yeufonic/yeufonic](https://github.com/yeufonic/yeufonic) | Web UI + Docker/Windows installer: prompt-to-song and recording covers, ABC editing, stems, LoRA training/import/sharing; runs on ComfyUI + YuE2 nodes | Docker/Win | — |
 | [victorcampeanu/OpenSuno-YuE2](https://github.com/victorcampeanu/OpenSuno-YuE2) | Mac/NVIDIA local song studio: Melody/Chords planning, musical sliders (Composition/Weirdness), model arranging, LoRA catalog, re-render from saved tokens | macOS/Win | MIT |
-| [deepbeepmeep/YuEGP](https://github.com/deepbeepmeep/YuEGP) | YuEGP (YuE1): optimized for "GPU poor" users, MMGP memory management | Linux/Win | Recommended in YuE-v1 README |
-| [joeljuvel/YuE-UI](https://github.com/joeljuvel/YuE-UI) | YuE-UI (YuE1): Gradio UI with batch generation, timeline visualization, incremental continuation and session save/load — runs on 8GB VRAM with quantized models | Cross-platform | Recommended in YuE-v1 README |
-| [sgsdxzy/YuE-exllamav2](https://github.com/sgsdxzy/YuE-exllamav2) | ExLlamaV2 accelerated implementation (with GUI) — one of the most efficient YuE1-era inference setups | Linux/Win | Apache-2.0 |
-| [alisson-anjos/YuE-exllamav2-UI](https://github.com/alisson-anjos/YuE-exllamav2-UI) | (YuE1) Gradio UI on top of YuE-exllamav2 — 5.45× end-to-end speedup measured on RTX 4090; Docker image available | Linux/Win/Docker | Apache-2.0 |
-| [alisson-anjos/YuE-Interface](https://github.com/alisson-anjos/YuE-Interface) | (YuE1) Dockerized Gradio UI — one env var pulls all official/quantized models; deploy locally or on RunPod | Docker/RunPod | — |
-| [WrongProtocol/YuE-exllamav2-UI](https://github.com/WrongProtocol/YuE-exllamav2-UI) | The original Gradio UI for YuE-exllamav2 (YuE1; YuE-v1 README) | Linux/Win | — |
 | [vrgamegirl19/Yue2_Studio](https://github.com/vrgamegirl19/Yue2_Studio) | YuE2 desktop music studio | Windows | Apache-2.0 |
 | [krakenunbound/yue2-studio](https://github.com/krakenunbound/yue2-studio) | Native Windows music studio: local model download, lyrics/cover editing | Windows | — |
 | [Ladypoly/YuE2_WebUI](https://github.com/Ladypoly/YuE2_WebUI) | YuE2 WebUI | — | Apache-2.0 |
-| [dynamohum/YuE2gen-studio](https://github.com/dynamohum/YuE2gen-studio) | Web UI for cover recording / prompt-based songwriting / editing | — | Apache-2.0 |
-| [Mozer/YuE-extend](https://github.com/Mozer/YuE-extend) | YuE1 music continuation (mp3 extend) + GUI, with a Colab version | Cross-platform | Apache-2.0 |
 | [CodeCat04/Whiskerwave-Studio](https://github.com/CodeCat04/Whiskerwave-Studio) | Local-first YuE2 generation GUI + Ollama-assisted lyric writing | — | — |
 | [DocShotgun/ds-yue-webui](https://github.com/DocShotgun/ds-yue-webui) | YuE2 WebUI: generate / cover / edit | — | — |
-| [aidec/YuE-exllamav2-GUI-easy](https://github.com/aidec/YuE-exllamav2-GUI-easy) | (YuE1) Easy-setup GUI for YuE-exllamav2 (Traditional Chinese interface) | Windows | — |
 | [LeeAeron/YuE2UI](https://github.com/LeeAeron/YuE2UI) | YuE2 desktop app | — | Apache-2.0 |
 
 ## ⚡ Quantization & Acceleration
@@ -159,7 +151,6 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [daig/yue2-mlx](https://github.com/daig/yue2-mlx) | BF16-first MLX/MPS experiments, auto-tracking upstream | Apache-2.0 |
 | [arinltte/YuE2Mac](https://github.com/arinltte/YuE2Mac) | Local AI songwriting studio (Mac) | MIT |
 | [stavitian/yue2-studio](https://github.com/stavitian/yue2-studio) | macOS app + installer: YuE2-3B generation/cover/transcription (with 24 GB Mac fixes) | — |
-| [sdbds/YuE-for-windows](https://github.com/sdbds/YuE-for-windows) | YuE1 native Windows support (Gradio + Docker) | Apache-2.0 |
 | [Cognito-Inc-451/Yue2-CUDA-Windows](https://github.com/Cognito-Inc-451/Yue2-CUDA-Windows) | YuE2 CUDA Windows adaptation | — |
 | [siliconsense/yue2-studio-pc](https://github.com/siliconsense/yue2-studio-pc) | One-click batch to run YuE2 on NVIDIA GPUs (songs + covers) | — |
 | [Rdx-ai-art/yue2-mlx.pinokio](https://github.com/Rdx-ai-art/yue2-mlx.pinokio) | Pinokio one-click installer for YuE2-3B (Mac MLX) | — |
@@ -217,14 +208,12 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | Project | Description | Notes |
 |---|---|---|
-| [yolanother/runpod-yuegp-serverless](https://github.com/yolanother/runpod-yuegp-serverless) | YuEGP worker on RunPod Serverless | — |
 | [lee101/yue-cog](https://github.com/lee101/yue-cog) | Cog packaging for YuE2 + RunPod serverless adapter | — |
 | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) | YuE2 RunPod Serverless worker (style + lyrics → full song) | — |
 | [Sparaa/yue2-sidecar](https://github.com/Sparaa/yue2-sidecar) | FastAPI task API (built on yue2-infer, ABC covers and long songs) | Apache-2.0 |
 | [arthurfarache/muvflow-yue](https://github.com/arthurfarache/muvflow-yue) | YuE music generation API (SaladCloud) | — |
 | [giapnguyen74/yue2-server](https://github.com/giapnguyen74/yue2-server) | YuE2 model server | — |
 | [John-yg-Yim/LastAlbum-music-api](https://github.com/John-yg-Yim/LastAlbum-music-api) | FastAPI song generation service based on YuE (LastAlbum backend) | — |
-| [usamireko/YuE-exllamav2-Colab](https://github.com/usamireko/YuE-exllamav2-Colab) | One-click YuE-exllamav2 on Google Colab | Apache-2.0 |
 
 ## 📚 Tutorials & Best Practices
 
@@ -245,6 +234,27 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - **ComfyUI Wiki: YuE2-3B intro and native support**: [comfyui-wiki.com/en/news/2026-09-11-yue2-3b](https://comfyui-wiki.com/en/news/2026-09-11-yue2-3b) — includes ComfyUI dependency conflict notes (PyTorch/Transformers version pins).
 - **DeepWiki: YuE code walkthrough**: [deepwiki.com/multimodal-art-projection/YuE](https://deepwiki.com/multimodal-art-projection/YuE) — visualized docs for `YuE2Pipeline` architecture, AR/NAR/VAE modules and backend acceleration.
 - **VRAM cheat sheet (YuE2)**: 24GB+ → official BF16; 12–16GB → Q8 GGUF / FP8; 8GB → Q4/Q8 GGUF (audio.cpp / yue2.cpp, community reports 8–9GB); Mac → MLX / audio.cpp Metal. YuE1's YuEGP / YuE-UI cannot load YuE2.
+
+## 🗄️ Archive
+
+> Entries whose projects went quiet for over a year, or whose repos are archived, land here — kept for archaeological value; grading rules in [CONTRIBUTING · Maintenance](CONTRIBUTING.md#-维护约定--maintenance). **Archived is not removed**: they still serve legacy YuE1 workflows; successor PRs for any 🔴 entry are welcome.
+
+| Project | Description | Last activity |
+|---|---|---|
+| [aidec/YuE-exllamav2-GUI-easy](https://github.com/aidec/YuE-exllamav2-GUI-easy) | (YuE1) Easy-setup GUI for YuE-exllamav2 (Traditional Chinese interface) (Windows) | — · 🔴 last push 2025-02 |
+| [alisson-anjos/YuE-exllamav2-UI](https://github.com/alisson-anjos/YuE-exllamav2-UI) | (YuE1) Gradio UI on top of YuE-exllamav2 — 5.45× end-to-end speedup measured on RTX 4090; Docker image available (Linux/Win/Docker) | Apache-2.0 · 🔴 last push 2025-02 |
+| [alisson-anjos/YuE-Interface](https://github.com/alisson-anjos/YuE-Interface) | (YuE1) Dockerized Gradio UI — one env var pulls all official/quantized models; deploy locally or on RunPod (Docker/RunPod) | — · 🔴 last push 2025-04 |
+| [deepbeepmeep/YuEGP](https://github.com/deepbeepmeep/YuEGP) | YuEGP (YuE1): optimized for "GPU poor" users, MMGP memory management (Linux/Win) | Recommended in YuE-v1 README · 🔴 last push 2025-02 |
+| [dynamohum/YuE2gen-studio](https://github.com/dynamohum/YuE2gen-studio) | Web UI for cover recording / prompt-based songwriting / editing | Apache-2.0 · 🔴 last push 2026-09, repo archived |
+| [joeljuvel/YuE-UI](https://github.com/joeljuvel/YuE-UI) | YuE-UI (YuE1): Gradio UI with batch generation, timeline visualization, incremental continuation and session save/load — runs on 8GB VRAM with quantized models (Cross-platform) | Recommended in YuE-v1 README · 🔴 last push 2025-04 |
+| [Mozer/YuE-extend](https://github.com/Mozer/YuE-extend) | YuE1 music continuation (mp3 extend) + GUI, with a Colab version (Cross-platform) | Apache-2.0 · 🔴 last push 2025-02 |
+| [sdbds/YuE-for-windows](https://github.com/sdbds/YuE-for-windows) | YuE1 native Windows support (Gradio + Docker) | Apache-2.0 · 🔴 last push 2025-03 |
+| [sgsdxzy/YuE-exllamav2](https://github.com/sgsdxzy/YuE-exllamav2) | ExLlamaV2 accelerated implementation (with GUI) — one of the most efficient YuE1-era inference setups (Linux/Win) | Apache-2.0 · 🔴 last push 2025-03 |
+| [usamireko/YuE-exllamav2-Colab](https://github.com/usamireko/YuE-exllamav2-Colab) | One-click YuE-exllamav2 on Google Colab | Apache-2.0 · 🔴 last push 2025-02 |
+| [WrongProtocol/YuE-exllamav2-UI](https://github.com/WrongProtocol/YuE-exllamav2-UI) | The original Gradio UI for YuE-exllamav2 (YuE1; YuE-v1 README) (Linux/Win) | — · 🔴 last push 2025-02 |
+| [yolanother/runpod-yuegp-serverless](https://github.com/yolanother/runpod-yuegp-serverless) | YuEGP worker on RunPod Serverless | — · 🔴 last push 2025-02 |
+
+---
 
 ## 🔗 Related Projects
 
