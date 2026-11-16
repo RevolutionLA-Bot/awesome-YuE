@@ -1,5 +1,6 @@
 # 收录通知模板 · Notification Templates
 
+> ⚠️ 2026-11 更新：GitHub 账号已注销，本模板**不再向 GitHub 代发**；清单地址统一为 `gitcode.com/LLLAAAAA/awesome-YuE`。新收录项目的回链请求改为在 GitCode Issue 或通过项目自带渠道提出。以下为 GitHub 时期的历史记录与模板原文。
 > 用途：Awesome YuE 收录新项目后，到对方仓库开一个友好通知 issue。
 > 说明：已使用 GitHub PAT 通过 API 代发，**53 个收录仓库全部处理完毕**（2026-09-26）：49 个仓库通知 issue 已发送，4 个仓库（ianiv/YuE2、alisson-anjos/YuE-exllamav2-UI、alisson-anjos/YuE-Interface、WrongProtocol/YuE-exllamav2-UI）关闭了 Issue 区，无法发送——后续可改为关注其 Releases/动态或跳过。
 > 原则：只发一条、语气客气、明确给出"调整/下架"出口与联系方式（liuang0307@foxmail.com）。
@@ -15,7 +16,7 @@
 ```markdown
 Hi! 👋
 
-I'm the maintainer of **[awesome-YuE](https://github.com/RevolutionLA/awesome-YuE)** — a curated list of the YuE / YuE2 ecosystem: UIs, quantized runtimes, ComfyUI nodes, local ports, cloud serving and tutorials.
+I'm the maintainer of **[awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)** — a curated list of the YuE / YuE2 ecosystem: UIs, quantized runtimes, ComfyUI nodes, local ports, cloud serving and tutorials.
 
 I'm happy to let you know that **your project has been included** in the list:
 
@@ -40,7 +41,7 @@ Thanks for building for the YuE community! 🎶
 ```markdown
 你好！👋
 
-我是 **[awesome-YuE](https://github.com/RevolutionLA/awesome-YuE)** 的维护者，这是一份 YuE / YuE2 生态的精选清单（界面、量化加速、ComfyUI 节点、本地移植、云部署、教程等）。
+我是 **[awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)** 的维护者，这是一份 YuE / YuE2 生态的精选清单（界面、量化加速、ComfyUI 节点、本地移植、云部署、教程等）。
 
 很高兴通知你：**你的项目已被收录**：
 
@@ -81,7 +82,7 @@ Thanks for building for the YuE community! 🎶
 
 ## 反向链接请求 Backlink Requests（2026-09-26 完成）
 
-> 在上一步的通知 issue 里各追加了**一条**"可选 backlink 请求"评论——请对方在其 README 加一行 `Listed in [awesome-YuE](https://github.com/RevolutionLA/awesome-YuE)`。语气明确 optional，一次性，不刷屏。
+> 在上一步的通知 issue 里各追加了**一条**"可选 backlink 请求"评论——请对方在其 README 加一行 `Listed in [awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)`。语气明确 optional，一次性，不刷屏。
 > 实现方式：逐一反查每个收录仓库中由 `RevolutionLA` 创建、标题含 `awesome-YuE` 的**未关闭** issue，仅在其上追加评论（已存在同款评论的自动跳过）。
 
 **成功发送 57 条**（仓库#issue 编号）：

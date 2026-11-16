@@ -40,7 +40,7 @@ comfyui  mlx  song-generation  open-source-ai
 ### 1.2 About 描述与 Website ✅ 已完成
 
 - **Description**：`🎵 Curated list of the YuE / YuE2 open-source music generation ecosystem — UIs, quantization, ComfyUI nodes, Mac/MLX ports, cloud serving & tutorials. 70+ projects.`
-- **Website**：留 `https://github.com/RevolutionLA/awesome-YuE`（若将来做 GitHub Pages 站点再改）
+- **Website**：留 `https://gitcode.com/LLLAAAAA/awesome-YuE`（若将来做 GitHub Pages 站点再改）
 
 ### 1.3 Social Preview 图 ✅ 已完成
 
@@ -63,7 +63,7 @@ README 顶部已有「🚀 快速选择 Quick Picks」决策表——这是全�
 操作：
 1. Fork 官方仓库，在 README 的 "Community" / "Ecosystem" 段落**追加一行**（不要改动其他内容，降低合并阻力）：
    ```markdown
-   - [awesome-YuE](https://github.com/RevolutionLA/awesome-YuE) — Community-curated list of 70+ YuE / YuE2 ecosystem projects: UIs, quantization, ComfyUI nodes, Mac ports, serving and tutorials (CC0, EN/CN).
+   - [awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE) — Community-curated list of 70+ YuE / YuE2 ecosystem projects: UIs, quantization, ComfyUI nodes, Mac ports, serving and tutorials (CC0, EN/CN).
    ```
 2. PR 标题：`docs: link community-curated awesome-YuE list`
 3. PR 正文（**重点是"我做过什么"而不是"请帮我"**）：
@@ -72,7 +72,7 @@ README 顶部已有「🚀 快速选择 Quick Picks」决策表——这是全�
 Hi! The community has built a lot around YuE/YuE2 — GUIs, exl2/INT8/GGML runtimes, ComfyUI nodes, Apple Silicon MLX ports, serverless templates, LoRA trainers — but they're scattered across GitHub and hard to discover.
 
 I've been maintaining a curated, bilingual (EN/CN), CC0 list of 70+ of them, with inclusion criteria and quarterly link checks:
-https://github.com/RevolutionLA/awesome-YuE
+https://gitcode.com/LLLAAAAA/awesome-YuE
 
 This PR adds a single line to the README linking it. Happy to adjust the wording or placement, and I'll keep the list updated. If you'd rather I open a Discussion instead, just let me know.
 
@@ -93,7 +93,7 @@ Thanks for releasing YuE/YuE2 — it's a great model to build around. 🎶
 
 ```text
 Looking for more YuE2 tools? The community maintains an awesome-list here:
-https://github.com/RevolutionLA/awesome-YuE
+https://gitcode.com/LLLAAAAA/awesome-YuE
 ```
 
 同理适用于任何已写过 YuE 的第三方博客/文档站——**找已有流量的人借力，比自己造流量快得多**。
@@ -120,7 +120,7 @@ https://github.com/RevolutionLA/awesome-YuE
 
 ```markdown
 Small follow-up: if you find the list useful, adding a line like
-"Listed in [awesome-YuE](https://github.com/RevolutionLA/awesome-YuE)" to your README
+"Listed in [awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)" to your README
 helps others discover the ecosystem (and your project). Totally optional — thanks again! 🎶
 ```
 
@@ -142,7 +142,7 @@ helps others discover the ecosystem (and your project). Totally optional — tha
 分发渠道：知乎（长文）、B站（视频/专栏）、即刻/V2EX（短文）、Reddit（英文版）、X（英文版）。每篇文末统一放一句：
 
 ```text
-完整生态清单（70+ 项目，持续更新）：https://github.com/RevolutionLA/awesome-YuE
+完整生态清单（70+ 项目，持续更新）：https://gitcode.com/LLLAAAAA/awesome-YuE
 ```
 
 ---
@@ -158,7 +158,7 @@ helps others discover the ecosystem (and your project). Totally optional — tha
 ```text
 Since YuE2 dropped, a bunch of great community tools have scattered across GitHub — I kept losing track of them, so I curated them into one list:
 
-https://github.com/RevolutionLA/awesome-YuE
+https://gitcode.com/LLLAAAAA/awesome-YuE
 
 What's inside:
 - GUIs that run on modest hardware (YuEGP for GPU-poor, 8GB VRAM quantized UIs)
@@ -182,7 +182,7 @@ The YuE / YuE2 ecosystem is exploding 🎶 so I curated everything into one awes
 GUIs · quantized runtimes · ComfyUI nodes · Mac MLX ports · cloud serving · tutorials
 
 Start here if you're not sure which one to use 👇 (Quick Picks table)
-⭐ https://github.com/RevolutionLA/awesome-YuE
+⭐ https://gitcode.com/LLLAAAAA/awesome-YuE
 
 PRs welcome — missing something? Open an issue!
 #AI_music #YuE #opensource
@@ -195,7 +195,7 @@ PRs welcome — missing something? Open an issue!
 ```text
 Hi! I maintain a curated ecosystem list for YuE / YuE2: UIs, quantization, ComfyUI nodes, Mac ports, serving templates and tutorials.
 
-https://github.com/RevolutionLA/awesome-YuE
+https://gitcode.com/LLLAAAAA/awesome-YuE
 
 Feel free to link it from the model card if you find it useful — happy to take feedback or requests.
 ```
@@ -205,7 +205,7 @@ Feel free to link it from the model card if you find it useful — happy to take
 在 `#showcase`、`#ai-music` 频道简短发：
 
 ```text
-Hey! I keep an awesome-list of YuE / YuE2 tools (GUIs, quantization, ComfyUI nodes, Mac ports): https://github.com/RevolutionLA/awesome-YuE — useful if you're running YuE locally. Suggestions welcome!
+Hey! I keep an awesome-list of YuE / YuE2 tools (GUIs, quantization, ComfyUI nodes, Mac ports): https://gitcode.com/LLLAAAAA/awesome-YuE — useful if you're running YuE locally. Suggestions welcome!
 ```
 
 ### 4.5 中文社区（知乎 / B站 / 即刻 / V2EX）
@@ -215,7 +215,7 @@ Hey! I keep an awesome-list of YuE / YuE2 tools (GUIs, quantization, ComfyUI nod
 ```text
 YuE 是 m-a-p 团队开源的全曲生成模型（歌词直出完整人声+伴奏歌曲），社区衍生工具很多但比较分散，我整理了一份持续维护的清单：
 
-https://github.com/RevolutionLA/awesome-YuE
+https://gitcode.com/LLLAAAAA/awesome-YuE
 
 内容包括：低显存 GUI（8GB 也能跑）、exl2/INT8/GGML 量化方案、ComfyUI 节点、Mac MLX 移植、云部署模板、LoRA 训练器和提示词最佳实践。
 
@@ -242,13 +242,13 @@ https://github.com/RevolutionLA/awesome-YuE
 **第 4 周起（分发）**
 - [ ] Reddit → X → 中文社区，每周 1–2 个渠道，不要同日全发
 
-**衡量指标**（每周看一次，看趋势而非绝对值）
+**衡量指标**（每周看一次，看趋势而非绝对值；2026-11 起主阵地在 GitCode，原 GitHub Traffic/Insights 列随账号注销失效，改用 GitCode 仓库统计页，外链搜索也用 GitCode/GitHub 全局搜索 `gitcode.com/LLLAAAAA/awesome-YuE`）
 
 | 指标 | 在哪看 | 说明 |
 |---|---|---|
 | Star 增量 | GitHub Insights → Traffic | 判断哪次推广真正有效 |
 | 访问来源 | Traffic → Referring sites | 反推哪个渠道带来流量 |
-| 外链数 | GitHub 搜索 `"awesome-YuE" -repo:RevolutionLA/awesome-YuE` | 北极星指标 |
+| 外链数 | GitHub/GitCode 全局搜索 `"awesome-YuE" "LLLAAAAA"` | 北极星指标 |
 | Inbound PR / Issue | Issues | 清单是否进入"社区自转"状态 |
 
 > **真正的成功标志**：开始有人主动提 PR 补充条目。到那一步，清单就从"你的项目"变成"社区的基础设施"，推广成本会自己降到零。

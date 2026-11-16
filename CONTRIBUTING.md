@@ -74,8 +74,8 @@ Thanks for your interest in contributing to **Awesome YuE**! This repo curates t
 
 ## 🧹 维护约定 · Maintenance
 
-- 链接有效性与项目活性由 link-check 工作流**每周自动巡检**（死链即 CI 报红；活性分级见下）；
-- **活性分级 · Liveness tiers**（每周 workflow 自动产出 `docs/liveness-report.json`）：
+- 链接有效性与项目活性**每周自动巡检**：本机计划任务 `awesome-YuE weekly check`（周一全量）+ `awesome-YuE liveness rerun`（周二补跑上次被限流的条目），入口 `scripts/weekly_check.py`，变化自动提交并推送本仓库；
+- **活性分级 · Liveness tiers**（每周自动产出 `docs/liveness-report.json`）：
   - 🟢 最近 6 个月内有 push；🟡 6–18 个月；🔴 超过 18 个月或已归档；API 拿不到记 `unknown`（限流降级，沿用上次标记并打 warning）；
   - 分级阈值以本节为准——`scripts/liveness.py` 与 README 统计行都是它的执行结果，改阈值只改这里；
   - **标记描述的是活跃度，不是推荐度**：慢工出细活的仓库（如半年一更的量化运行时）落在 🟡 不代表它不好；

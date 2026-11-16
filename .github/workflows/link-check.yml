@@ -1,3 +1,6 @@
+# 现状说明（2026-11）：仓库已迁至 GitCode（gitcode.com/LLLAAAAA/awesome-YuE），
+# 本工作流在 GitCode 上不会执行，每周巡检改由本机计划任务跑 scripts/weekly_check.py。
+# 文件保留为 GitHub 镜像/未来回迁的即插即用配置。
 name: link-check
 
 on:

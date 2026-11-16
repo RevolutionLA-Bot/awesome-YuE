@@ -115,7 +115,7 @@ Windows 用户以前最难受，现在有几个真正省事的：
 
 **本文只覆盖了主要方案，完整清单（70+ 项目，含 ComfyUI 节点、DAW 桥接、云部署模板、LoRA 训练器等）在这里持续更新：**
 
-**https://github.com/RevolutionLA/awesome-YuE**
+**https://gitcode.com/LLLAAAAA/awesome-YuE**
 
 ---
 

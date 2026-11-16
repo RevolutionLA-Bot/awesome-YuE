@@ -5,6 +5,7 @@
     python scripts/liveness.py                 # 只打印统计
     python scripts/liveness.py --json docs/liveness-report.json
     python scripts/liveness.py --json docs/liveness-report.json --update-readme
+    python scripts/liveness.py --stale-only    # 只重查上次 unknown/stale 的条目（限流补跑）
 
 分级规则的唯一事实源是 CONTRIBUTING.md「维护约定」：
   🟢 pushed_at 距今 <6 个月 · 🟡 6–18 个月 · 🔴 >18 个月或 archived · ⚪ unknown
@@ -102,6 +103,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", default="docs/liveness-report.json")
     ap.add_argument("--update-readme", action="store_true")
+    ap.add_argument("--stale-only", action="store_true",
+                    help="只重新请求上次 unknown/stale 的条目，其余原样沿用（匿名 60/h 限流下分两天刷全表）")
     args = ap.parse_args()
 
     now = datetime.now(timezone.utc)
@@ -110,6 +113,12 @@ def main():
 
     entries, warns = [], []
     for key in sorted(repos):
+        prev = prev_entries.get(key)
+        if args.stale_only and prev and not (prev.get("stale") or prev.get("tier") == "unknown"):
+            e = dict(prev)
+            e["stale"] = False  # 上次就是新数据，本轮沿用不算 stale
+            entries.append(e)
+            continue
         data, err = fetch_repo(repos[key])
         if data is None:
             prev = prev_entries.get(key)
