@@ -4,9 +4,9 @@
 
 **A curated list of YuE ecosystem resources: integrations, tools, UIs, models, tutorials and best practices.**
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/RevolutionLA/awesome-YuE?style=social)](https://github.com/RevolutionLA/awesome-YuE/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![Powered by YuE](https://img.shields.io/badge/Powered%20by-YuE-8A2BE2)](https://github.com/multimodal-art-projection/YuE)
+[![weekly link & liveness check](https://img.shields.io/badge/check-link%20%2B%20liveness-brightgreen)](docs/liveness-report.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 [简体中文](README.md) | English
@@ -17,9 +17,10 @@
 
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
-> 📊 **99 entries (78 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://github.com/RevolutionLA/awesome-YuE/commits/main) · Link health guarded by a [weekly automated check](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml)
-> 🫀 Project liveness (77 GitHub repos): 🟢 63 · 🟡 2 · 🔴 12 · ⚪ 0 · checked 2026-11-01 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
+> 📊 **99 entries (77 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · Link health and project liveness checked weekly; report in [docs/liveness-report.json](docs/liveness-report.json)
+> 🫀 Project liveness (76 GitHub repos): 🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · checked 2026-11-16 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
+> ⚠️ **Migration notice (Nov 2026)**: this list has moved from GitHub to GitCode (the old account is gone). If your README still links `github.com/RevolutionLA/awesome-YuE`, please point it to [gitcode.com/LLLAAAAA/awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE) — the old URLs are all dead.
 
 ---
 
@@ -49,7 +50,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | Your situation | Go to |
 |---|---|
 | Just want to hear it first | [NOIZ online demo](https://yue.noizai.net/) — free in the browser, no setup |
-| Windows, want it working out of the box (100% offline) | [RevolutionLA/YuE2-Music-Workbench](https://github.com/RevolutionLA/YuE2-Music-Workbench) — songwriting + covers + RVC + LRC lyrics + batch queue |
+| Windows, want it working out of the box (100% offline) | [LLLAAAAA/YuE2-Music-Workbench](https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench) — songwriting + covers + RVC + LRC lyrics + batch queue |
 | Want instrumental / backing tracks | [Official yue2-music Skill v1.2.0](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) — new instrumental generation and instrumental covers; [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) also has a one-click Instrumental switch |
 | Want a cover / keep the melody, swap lyrics | [Official cover guide](https://github.com/multimodal-art-projection/YuE/blob/main/docs/covers.md) + [SheetSage2](https://huggingface.co/m-a-p/SheetSage2); or [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio), [yeufonic](https://github.com/yeufonic/yeufonic) |
 | 24GB+ VRAM, best quality | [Official YuE2 BF16](https://github.com/multimodal-art-projection/YuE) + [official Skill](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) |
@@ -105,7 +106,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | Project | Description | Platform | Notes |
 |---|---|---|---|
-| ⭐ [RevolutionLA/YuE2-Music-Workbench](https://github.com/RevolutionLA/YuE2-Music-Workbench) | Local AI music workstation: YuE2 songwriting + AI covers + RVC voice conversion + LRC synced lyrics + batch queue — 100% offline, ready out of the box | Windows | Featured |
+| ⭐ [LLLAAAAA/YuE2-Music-Workbench](https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench) | Local AI music workstation: YuE2 songwriting + AI covers + RVC voice conversion + LRC synced lyrics + batch queue — 100% offline, ready out of the box | Windows | Featured |
 | [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) | Local AI song studio (v3.7.0): editable staff score, SheetSage2 covers, instrumental switch, six-stem separation, audio-to-MIDI and built-in LoRA training | Windows/Linux | MIT |
 | [scragnog/HOT-Step-CPP](https://github.com/scragnog/HOT-Step-CPP) | C++/GGML desktop music workstation: switch between ACE-Step 1.5, MiniMax-Music3 and YuE2; built-in dataset labelling and native AR/NAR joint LoRA training, no Python | Win/Linux/macOS | MIT |
 | [igrbible/Ruach_Studio](https://github.com/igrbible/Ruach_Studio) | Full YuE2 workstation built on yue2.cpp: ABC score editing, two seeds, library/favourites, 200 instrument probes, built-in LoRA training | Windows/NVIDIA | AGPL-3.0 |

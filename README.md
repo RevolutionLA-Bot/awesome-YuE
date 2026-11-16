@@ -6,11 +6,10 @@
 
 *A curated list of YuE ecosystem resources: integrations, tools, UIs, models, tutorials and best practices.*
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/RevolutionLA/awesome-YuE?style=social)](https://github.com/RevolutionLA/awesome-YuE/stargazers)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 [![Powered by YuE](https://img.shields.io/badge/Powered%20by-YuE-8A2BE2)](https://github.com/multimodal-art-projection/YuE)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![link-check](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml/badge.svg)](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml)
+[![每周链接+活性巡检](https://img.shields.io/badge/%E5%B7%A1%E6%A3%80-link%20%2B%20liveness-brightgreen)](docs/liveness-report.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 简体中文 | [English](README_EN.md)
@@ -23,10 +22,11 @@ YuE（乐）是 [m-a-p](https://github.com/multimodal-art-projection) 团队开�
 
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
-> 📊 **收录 99 条（78 个 GitHub 项目 + 模型权重/教程/云服务）**，其中 12 条停更条目已移入[归档](#-归档-archive) · 最近更新见 [提交历史](https://github.com/RevolutionLA/awesome-YuE/commits/main) · 链接有效性由 [每周自动巡检](https://github.com/RevolutionLA/awesome-YuE/actions/workflows/link-check.yml) 守护
-> 🫀 项目活性（77 个 GitHub 仓库参与分级）：🟢 63 · 🟡 2 · 🔴 12 · ⚪ 0 · 巡检 2026-11-01 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
+> 📊 **收录 99 条（77 个 GitHub 项目 + 模型权重/教程/云服务）**，其中 12 条停更条目已移入[归档](#-归档-archive) · 最近更新见 [提交历史](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · 链接有效性与项目活性每周巡检，报告存 [docs/liveness-report.json](docs/liveness-report.json)
+> 🫀 项目活性（76 个 GitHub 仓库参与分级）：🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · 巡检 2026-11-16 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 收录标准与提交方式见 [贡献指南](CONTRIBUTING.md)。分类排序大致按热度/活跃度，仅供浏览参考。
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
+> ⚠️ **2026-11 迁移公告**：本清单已从 GitHub 整体迁至 GitCode（原账号已注销）。若你的项目 README 仍链接旧地址 `github.com/RevolutionLA/awesome-YuE`，请改为 [gitcode.com/LLLAAAAA/awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)，旧链接已全部失效。
 
 ---
 
@@ -56,7 +56,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | 你的情况 | 直接去 |
 |---|---|
 | 只想先听听效果 | [NOIZ 在线 Demo](https://yue.noizai.net/) — 浏览器免费试玩，不用装环境 |
-| Windows，想开箱即用、100% 离线 | [RevolutionLA/YuE2-Music-Workbench](https://github.com/RevolutionLA/YuE2-Music-Workbench) — 写歌 + 翻唱 + RVC 换声 + LRC 歌词 + 批量队列 |
+| Windows，想开箱即用、100% 离线 | [LLLAAAAA/YuE2-Music-Workbench](https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench) — 写歌 + 翻唱 + RVC 换声 + LRC 歌词 + 批量队列 |
 | 想做纯音乐 / 伴奏 | [官方 yue2-music Skill v1.2.0](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) — 新增纯音乐生成与纯音乐翻唱；[timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) 的 Instrumental 开关也可一键去人声 |
 | 想翻唱 / 保留旋律换歌词 | [官方 Cover 指南](https://github.com/multimodal-art-projection/YuE/blob/main/docs/covers.md) + [SheetSage2](https://huggingface.co/m-a-p/SheetSage2) 扒谱；或 [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio)、[yeufonic](https://github.com/yeufonic/yeufonic) |
 | 显存 24GB+，要最好音质 | [官方 YuE2 BF16](https://github.com/multimodal-art-projection/YuE) + [官方 Skill](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) |
@@ -112,7 +112,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | 项目 | 说明 | 平台 | 备注 |
 |---|---|---|---|
-| ⭐ [RevolutionLA/YuE2-Music-Workbench](https://github.com/RevolutionLA/YuE2-Music-Workbench) | 本地 AI 音乐生成工作站：YuE2 写歌 + AI 翻唱 + RVC 换声 + LRC 滚动歌词 + 批量队列，100% 离线开箱即用 | Windows | 特别推荐 |
+| ⭐ [LLLAAAAA/YuE2-Music-Workbench](https://gitcode.com/LLLAAAAA/YuE2-Music-Workbench) | 本地 AI 音乐生成工作站：YuE2 写歌 + AI 翻唱 + RVC 换声 + LRC 滚动歌词 + 批量队列，100% 离线开箱即用 | Windows | 特别推荐 |
 | [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) | 本地 AI 歌曲工作室（v3.7.0）：可编辑五线谱、SheetSage2 翻唱、纯音乐开关、六轨分离、音频转 MIDI 与内置 LoRA 训练 | Windows/Linux | MIT |
 | [scragnog/HOT-Step-CPP](https://github.com/scragnog/HOT-Step-CPP) | C++/GGML 桌面音乐工作站：ACE-Step 1.5、MiniMax-Music3、YuE2 三引擎切换；内置数据集标注与原生 AR/NAR LoRA 联合训练，无需 Python | Win/Linux/macOS | MIT |
 | [igrbible/Ruach_Studio](https://github.com/igrbible/Ruach_Studio) | 基于 yue2.cpp 的完整 YuE2 工作站：ABC 乐谱编辑、双种子、作品库/收藏、200 种乐器探测、内置 LoRA 训练 | Windows/NVIDIA | AGPL-3.0 |

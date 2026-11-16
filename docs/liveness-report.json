@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-11-01",
+ "checked_at": "2026-11-16",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
- "total_repos": 77,
+ "total_repos": 76,
  "totals": {
   "green": 63,
-  "yellow": 2,
+  "yellow": 1,
   "red": 12,
   "unknown": 0
  },
@@ -13,7 +13,7 @@
   {
    "repo": "0xshug0/audio.cpp",
    "tier": "green",
-   "pushed_at": "2026-11-01T05:19:17Z",
+   "pushed_at": "2026-11-16T03:35:59Z",
    "archived": false,
    "renamed_to": "0xShug0/audio.cpp",
    "stale": false
@@ -21,7 +21,7 @@
   {
    "repo": "ace-step/ace-step-1.5",
    "tier": "green",
-   "pushed_at": "2026-10-11T14:11:22Z",
+   "pushed_at": "2026-11-08T16:58:40Z",
    "archived": false,
    "renamed_to": "ace-step/ACE-Step-1.5",
    "stale": false
@@ -69,7 +69,7 @@
   {
    "repo": "betweentwomidnights/gary4juce",
    "tier": "green",
-   "pushed_at": "2026-11-01T06:56:51Z",
+   "pushed_at": "2026-11-12T10:17:59Z",
    "archived": false,
    "renamed_to": "betweentwomidnights/gary4juce",
    "stale": false
@@ -77,7 +77,7 @@
   {
    "repo": "blizaine/maestro",
    "tier": "green",
-   "pushed_at": "2026-10-31T16:57:05Z",
+   "pushed_at": "2026-11-10T20:53:14Z",
    "archived": false,
    "renamed_to": "Blizaine/Maestro",
    "stale": false
@@ -109,7 +109,7 @@
   {
    "repo": "comfy-org/workflow_templates",
    "tier": "green",
-   "pushed_at": "2026-11-01T01:59:39Z",
+   "pushed_at": "2026-11-15T15:01:12Z",
    "archived": false,
    "renamed_to": "Comfy-Org/workflow_templates",
    "stale": false
@@ -148,8 +148,8 @@
   },
   {
    "repo": "deepseek-ai/awesome-deepseek-integration",
-   "tier": "yellow",
-   "pushed_at": "2026-02-23T16:27:47Z",
+   "tier": "green",
+   "pushed_at": "2026-11-13T10:31:30Z",
    "archived": false,
    "renamed_to": "deepseek-ai/awesome-deepseek-integration",
    "stale": false
@@ -213,7 +213,7 @@
   {
    "repo": "igrbible/ruach_studio",
    "tier": "green",
-   "pushed_at": "2026-10-31T20:16:05Z",
+   "pushed_at": "2026-11-13T14:59:42Z",
    "archived": false,
    "renamed_to": "igrbible/Ruach_Studio",
    "stale": false
@@ -221,7 +221,7 @@
   {
    "repo": "inikolax/remiqora",
    "tier": "green",
-   "pushed_at": "2026-10-31T06:03:46Z",
+   "pushed_at": "2026-11-14T06:06:57Z",
    "archived": false,
    "renamed_to": "inikolax/remiqora",
    "stale": false
@@ -229,7 +229,7 @@
   {
    "repo": "jackknifeai/killa-yue",
    "tier": "green",
-   "pushed_at": "2026-10-24T01:43:13Z",
+   "pushed_at": "2026-11-09T07:59:01Z",
    "archived": false,
    "renamed_to": "JackKnifeAI/killa-yue",
    "stale": false
@@ -287,344 +287,294 @@
    "tier": "green",
    "pushed_at": "2026-09-22T07:31:10Z",
    "archived": false,
-   "renamed_to": "lee101/yue-cog",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "leeaeron/yue2ui",
    "tier": "green",
    "pushed_at": "2026-09-23T15:05:54Z",
    "archived": false,
-   "renamed_to": "LeeAeron/YuE2UI",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "lvxworld/lux-in-music",
    "tier": "green",
    "pushed_at": "2026-10-26T09:12:17Z",
    "archived": false,
-   "renamed_to": "lvxworld/lux-in-music",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "mikkel/yue2-concept-sliders",
    "tier": "green",
    "pushed_at": "2026-10-23T06:46:35Z",
    "archived": false,
-   "renamed_to": "mikkel/yue2-concept-sliders",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "mitnits/yue2-same-music-new-lyrics",
    "tier": "green",
    "pushed_at": "2026-10-26T12:22:25Z",
    "archived": false,
-   "renamed_to": "mitnits/yue2-same-music-new-lyrics",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "mozer/yue-extend",
    "tier": "red",
    "pushed_at": "2025-02-24T12:29:33Z",
    "archived": false,
-   "renamed_to": "Mozer/YuE-extend",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "multimodal-art-projection/yue",
    "tier": "green",
    "pushed_at": "2026-11-01T05:46:34Z",
    "archived": false,
-   "renamed_to": "multimodal-art-projection/YuE",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "nheegen/yue2-session-bridge",
    "tier": "green",
    "pushed_at": "2026-09-18T06:59:42Z",
    "archived": false,
-   "renamed_to": "nheegen/yue2-session-bridge",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "noizai/yue2-turbo",
    "tier": "green",
    "pushed_at": "2026-09-22T18:48:32Z",
    "archived": false,
-   "renamed_to": "NoizAI/YuE2-Turbo",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "nomadkaraoke/python-audio-separator",
    "tier": "green",
    "pushed_at": "2026-10-29T17:22:08Z",
    "archived": false,
-   "renamed_to": "nomadkaraoke/python-audio-separator",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "nvmax/comfyui-yue2",
    "tier": "green",
    "pushed_at": "2026-09-13T04:49:29Z",
    "archived": false,
-   "renamed_to": "nvmax/ComfyUI-YuE2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "o-l-l-i/comfyui-olm-yue2",
    "tier": "green",
    "pushed_at": "2026-09-11T13:06:06Z",
    "archived": false,
-   "renamed_to": "o-l-l-i/ComfyUI-Olm-YuE2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "pasikoodaa/yue2-radio",
    "tier": "green",
    "pushed_at": "2026-09-17T12:18:46Z",
    "archived": false,
-   "renamed_to": "PasiKoodaa/YuE2-Radio",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "piscesbody/comfyui-yue2",
    "tier": "green",
    "pushed_at": "2026-09-11T22:22:25Z",
    "archived": false,
-   "renamed_to": "piscesbody/ComfyUI-YuE2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "pytraveler/yue2-comfyui",
    "tier": "green",
    "pushed_at": "2026-10-31T23:27:57Z",
    "archived": false,
-   "renamed_to": "pytraveler/YuE2-ComfyUI",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "rdx-ai-art/yue2-mlx.pinokio",
    "tier": "green",
    "pushed_at": "2026-10-08T07:45:36Z",
    "archived": false,
-   "renamed_to": "Rdx-ai-art/yue2-mlx.pinokio",
-   "stale": false
-  },
-  {
-   "repo": "revolutionla/yue2-music-workbench",
-   "tier": "green",
-   "pushed_at": "2026-10-30T19:35:23Z",
-   "archived": false,
-   "renamed_to": "RevolutionLA/YuE2-Music-Workbench",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "scragnog/hot-step-cpp",
    "tier": "green",
    "pushed_at": "2026-10-28T12:48:20Z",
    "archived": false,
-   "renamed_to": "scragnog/HOT-Step-CPP",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "scrypthunter/comfyui-yue2",
    "tier": "green",
    "pushed_at": "2026-09-28T06:03:11Z",
    "archived": false,
-   "renamed_to": "ScryptHunter/ComfyUI-YuE2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "sdbds/yue-for-windows",
    "tier": "red",
    "pushed_at": "2025-03-01T10:12:30Z",
    "archived": false,
-   "renamed_to": "sdbds/YuE-for-windows",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "serveurpersocom/yue2.cpp",
    "tier": "green",
    "pushed_at": "2026-10-16T09:19:29Z",
    "archived": false,
-   "renamed_to": "ServeurpersoCom/yue2.cpp",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "sgsdxzy/yue-exllamav2",
    "tier": "red",
    "pushed_at": "2025-03-11T07:50:38Z",
    "archived": false,
-   "renamed_to": "sgsdxzy/YuE-exllamav2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "siliconsense/yue2-studio-pc",
    "tier": "green",
    "pushed_at": "2026-10-24T10:38:38Z",
    "archived": false,
-   "renamed_to": "siliconsense/yue2-studio-pc",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "sindresorhus/awesome",
    "tier": "green",
    "pushed_at": "2026-09-02T02:10:47Z",
    "archived": false,
-   "renamed_to": "sindresorhus/awesome",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "smthemex/comfyui_yue",
    "tier": "green",
    "pushed_at": "2026-09-16T09:02:14Z",
    "archived": false,
-   "renamed_to": "smthemex/ComfyUI_YuE",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "sparaa/yue2-sidecar",
    "tier": "green",
    "pushed_at": "2026-09-16T16:46:54Z",
    "archived": false,
-   "renamed_to": "Sparaa/yue2-sidecar",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "sruckh/yue2-runpod",
    "tier": "green",
    "pushed_at": "2026-09-24T14:13:22Z",
    "archived": false,
-   "renamed_to": "sruckh/Yue2-runpod",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "starnodes2024/comfyui-yue2-trainer",
    "tier": "green",
    "pushed_at": "2026-09-14T12:38:26Z",
    "archived": false,
-   "renamed_to": "Starnodes2024/ComfyUI-YuE2-Trainer",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "stavitian/yue2-studio",
    "tier": "green",
    "pushed_at": "2026-09-15T08:27:43Z",
    "archived": false,
-   "renamed_to": "stavitian/yue2-studio",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "t8mars/comfyui-yue2-t8",
    "tier": "green",
    "pushed_at": "2026-10-31T16:14:20Z",
    "archived": false,
-   "renamed_to": "T8mars/Comfyui-YuE2-T8",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "theawaken1/comfyui-songlrc",
    "tier": "green",
    "pushed_at": "2026-09-25T16:43:21Z",
    "archived": false,
-   "renamed_to": "TheAwaken1/ComfyUI-SongLRC",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "thelocallab/comfyui-songscribe",
    "tier": "green",
    "pushed_at": "2026-09-16T09:36:40Z",
    "archived": false,
-   "renamed_to": "TheLocalLab/ComfyUI-SongScribe",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "timoncool/yue2-studio",
    "tier": "green",
    "pushed_at": "2026-11-01T10:27:25Z",
    "archived": false,
-   "renamed_to": "timoncool/YuE2-Studio",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "tonywestonuk/yue-studio",
    "tier": "green",
    "pushed_at": "2026-10-29T17:27:08Z",
    "archived": false,
-   "renamed_to": "tonywestonuk/YuE-Studio",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "unlimitedediting/comfyui-yue2fast",
    "tier": "green",
    "pushed_at": "2026-10-23T07:50:10Z",
    "archived": false,
-   "renamed_to": "UnlimitedEditing/ComfyUI-YuE2Fast",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "usamireko/yue-exllamav2-colab",
    "tier": "red",
    "pushed_at": "2025-02-06T02:04:19Z",
    "archived": false,
-   "renamed_to": "usamireko/YuE-exllamav2-Colab",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "vanch007/mlx-yue",
    "tier": "green",
    "pushed_at": "2026-10-12T16:31:30Z",
    "archived": false,
-   "renamed_to": "vanch007/mlx-Yue",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "victorcampeanu/opensuno-yue2",
    "tier": "green",
    "pushed_at": "2026-10-05T09:40:44Z",
    "archived": false,
-   "renamed_to": "victorcampeanu/OpenSuno-YuE2",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "vincentgourbin/yue2-mlx-swift",
    "tier": "green",
    "pushed_at": "2026-10-29T09:28:56Z",
    "archived": false,
-   "renamed_to": "VincentGourbin/yue2-mlx-swift",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "vrgamegirl19/yue2_studio",
    "tier": "green",
    "pushed_at": "2026-09-18T04:14:03Z",
    "archived": false,
-   "renamed_to": "vrgamegirl19/Yue2_Studio",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "wrongprotocol/yue-exllamav2-ui",
    "tier": "red",
    "pushed_at": "2025-02-11T02:42:48Z",
    "archived": false,
-   "renamed_to": "WrongProtocol/YuE-exllamav2-UI",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "yeufonic/yeufonic",
    "tier": "green",
    "pushed_at": "2026-11-01T16:10:33Z",
    "archived": false,
-   "renamed_to": "yeufonic/yeufonic",
-   "stale": false
+   "stale": true
   },
   {
    "repo": "yolanother/runpod-yuegp-serverless",
    "tier": "red",
    "pushed_at": "2025-02-06T00:05:13Z",
    "archived": false,
-   "renamed_to": "yolanother/runpod-yuegp-serverless",
-   "stale": false
+   "stale": true
   }
  ]
 }
