@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-24",
+ "checked_at": "2026-12-01",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
  "total_repos": 76,
