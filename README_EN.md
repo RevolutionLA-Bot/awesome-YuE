@@ -62,7 +62,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | Android, fully local | [Killa YuE](https://github.com/JackKnifeAI/killa-yue) — YuE2 on a phone (experimental; Snapdragon GPU / CPU) |
 | Want to use it in ComfyUI | ComfyUI native `YuE2GenerateMusic` node + [official workflow template](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/audio_yue2_text2music.json), see [ComfyUI Integrations](#-comfyui-integrations) |
 | Want to edit the score / keep melody, swap lyrics | [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio) (staff) · [FL-YuE2](https://github.com/filliptm/ComfyUI-FL-YuE2) (piano roll) |
-| Need cloud / an API | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) · [yue2-sidecar](https://github.com/Sparaa/yue2-sidecar) (FastAPI) |
+| Need cloud / an API | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) |
 | Don't want a Python env | [audio.cpp](https://github.com/0xShug0/audio.cpp) or [yue2.cpp](https://github.com/engival/yue2.cpp) — C++ runtime + GGUF, no Python required |
 
 > Short on VRAM? Jump to [Quantization & Acceleration](#-quantization--acceleration). Want the prompt recipes? See [Tutorials & Best Practices](#-tutorials--best-practices).
@@ -211,7 +211,6 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 |---|---|---|
 | [lee101/yue-cog](https://github.com/lee101/yue-cog) | Cog packaging for YuE2 + RunPod serverless adapter | — |
 | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) | YuE2 RunPod Serverless worker (style + lyrics → full song) | — |
-| [Sparaa/yue2-sidecar](https://github.com/Sparaa/yue2-sidecar) | FastAPI task API (built on yue2-infer, ABC covers and long songs) | Apache-2.0 |
 | [arthurfarache/muvflow-yue](https://github.com/arthurfarache/muvflow-yue) | YuE music generation API (SaladCloud) | — |
 | [giapnguyen74/yue2-server](https://github.com/giapnguyen74/yue2-server) | YuE2 model server | — |
 | [John-yg-Yim/LastAlbum-music-api](https://github.com/John-yg-Yim/LastAlbum-music-api) | FastAPI song generation service based on YuE (LastAlbum backend) | — |
@@ -261,7 +260,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | Project | Description |
 |---|---|
-| [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | Another open-source music generation foundation model (13.8k★), often compared/combined with YuE2; remiqora and HOT-Step integrate both in one UI |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Another open-source music generation foundation model (13.8k★), often compared/combined with YuE2; remiqora and HOT-Step integrate both in one UI |
 | [inikolax/remiqora](https://github.com/inikolax/remiqora) | Local studio unifying ACE-Step 1.5 and YuE2-3B (v0.4.1): YuE2 runs on audio.cpp's native server, with Demucs stems, a multitrack editor and a LoRA training UI |
 
 ## 👥 Community

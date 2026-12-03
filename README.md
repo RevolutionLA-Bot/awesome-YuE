@@ -68,7 +68,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | Android 上直接出歌 | [Killa YuE](https://github.com/JackKnifeAI/killa-yue) — 手机本地 YuE2（实验性，Snapdragon GPU / CPU） |
 | 想在 ComfyUI 里用 | ComfyUI 原生 `YuE2GenerateMusic` 节点 + [官方工作流模板](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/audio_yue2_text2music.json)，见 [ComfyUI 集成](#-comfyui-集成-comfyui-integrations) |
 | 想改乐谱 / 保留旋律换歌词 | [timoncool/YuE2-Studio](https://github.com/timoncool/YuE2-Studio)（五线谱）· [FL-YuE2](https://github.com/filliptm/ComfyUI-FL-YuE2)（钢琴卷帘） |
-| 要跑云端 / 需要 API | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) · [yue2-sidecar](https://github.com/Sparaa/yue2-sidecar)（FastAPI） |
+| 要跑云端 / 需要 API | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) |
 | 不想装 Python 环境 | [audio.cpp](https://github.com/0xShug0/audio.cpp) 或 [yue2.cpp](https://github.com/engival/yue2.cpp) — C++ 运行时 + GGUF，无需 Python |
 
 > 显存不够？直接翻到 [量化与推理加速](#-量化与推理加速-quantization--acceleration)；想系统了解写法，看 [教程与最佳实践](#-教程与最佳实践-tutorials--best-practices)。
@@ -217,7 +217,6 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 |---|---|---|
 | [lee101/yue-cog](https://github.com/lee101/yue-cog) | YuE2 的 Cog 打包 + RunPod serverless 适配器 | — |
 | [sruckh/Yue2-runpod](https://github.com/sruckh/Yue2-runpod) | YuE2 RunPod Serverless worker（风格+歌词 → 完整歌曲） | — |
-| [Sparaa/yue2-sidecar](https://github.com/Sparaa/yue2-sidecar) | FastAPI 任务 API（基于 yue2-infer，支持 ABC 翻唱与长歌） | Apache-2.0 |
 | [arthurfarache/muvflow-yue](https://github.com/arthurfarache/muvflow-yue) | YuE 音乐生成 API（SaladCloud） | — |
 | [giapnguyen74/yue2-server](https://github.com/giapnguyen74/yue2-server) | YuE2 模型服务器 | — |
 | [John-yg-Yim/LastAlbum-music-api](https://github.com/John-yg-Yim/LastAlbum-music-api) | 基于 YuE 的 FastAPI 歌曲生成服务（LastAlbum 后端） | — |
@@ -267,7 +266,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | 项目 | 说明 |
 |---|---|
-| [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | 另一个开源音乐生成基础模型（13.8k★），常与 YuE2 对比/搭配；remiqora、HOT-Step 把两者集成在同一界面 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 另一个开源音乐生成基础模型（13.8k★），常与 YuE2 对比/搭配；remiqora、HOT-Step 把两者集成在同一界面 |
 | [inikolax/remiqora](https://github.com/inikolax/remiqora) | 统一 ACE-Step 1.5 与 YuE2-3B 的本地工作室（v0.4.1）：YuE2 走 audio.cpp 原生服务，含 Demucs 分轨、多轨编辑器与 LoRA 训练 UI |
 
 ## 👥 社区 Community
