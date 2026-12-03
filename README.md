@@ -26,7 +26,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 > 🫀 项目活性（76 个 GitHub 仓库参与分级）：🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · 巡检 2026-11-17 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 收录标准与提交方式见 [贡献指南](CONTRIBUTING.md)。分类排序大致按热度/活跃度，仅供浏览参考。
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
-> ⚠️ **2026-11 迁移公告**：本清单已从 GitHub 整体迁至 GitCode（原账号已注销）。若你的项目 README 仍链接旧地址 `github.com/RevolutionLA/awesome-YuE`，请改为 [gitcode.com/LLLAAAAA/awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE)，旧链接已全部失效。
+> **托管说明**：本清单同步维护于 [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) 与 [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE)（2026-11 迁至 GitCode，2026-12 起以新账号 RevolutionLA-Bot 重新提供 GitHub 版）。若你的项目 README 仍链接旧地址 `github.com/RevolutionLA/awesome-YuE`，请改为上述任一新地址。
 
 ---
 

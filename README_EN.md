@@ -20,7 +20,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 > 📊 **99 entries (77 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · Link health and project liveness checked weekly; report in [docs/liveness-report.json](docs/liveness-report.json)
 > 🫀 Project liveness (76 GitHub repos): 🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · checked 2026-11-17 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
-> ⚠️ **Migration notice (Nov 2026)**: this list has moved from GitHub to GitCode (the old account is gone). If your README still links `github.com/RevolutionLA/awesome-YuE`, please point it to [gitcode.com/LLLAAAAA/awesome-YuE](https://gitcode.com/LLLAAAAA/awesome-YuE) — the old URLs are all dead.
+> **Hosting note**: this list is maintained on both [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) and [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) (moved to GitCode in Nov 2026; back on GitHub under the new account RevolutionLA-Bot since Dec 2026). If your README still links `github.com/RevolutionLA/awesome-YuE`, please switch to either new URL.
 
 ---
 
