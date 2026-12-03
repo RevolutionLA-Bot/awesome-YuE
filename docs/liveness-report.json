@@ -2,9 +2,9 @@
  "checked_at": "2026-12-03",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
- "total_repos": 77,
+ "total_repos": 76,
  "totals": {
-  "green": 64,
+  "green": 63,
   "yellow": 1,
   "red": 12,
   "unknown": 0
@@ -13,13 +13,13 @@
   {
    "repo": "0xshug0/audio.cpp",
    "tier": "green",
-   "pushed_at": "2026-12-03T16:20:31Z",
+   "pushed_at": "2026-12-03T18:24:09Z",
    "archived": false,
    "renamed_to": "0xShug0/audio.cpp",
    "stale": false
   },
   {
-   "repo": "ace-step/ace-step-1.5",
+   "repo": "ace-music/ace-step-1.5",
    "tier": "green",
    "pushed_at": "2026-11-08T16:58:40Z",
    "archived": false,
@@ -413,7 +413,7 @@
   {
    "repo": "revolutionla-bot/awesome-yue",
    "tier": "green",
-   "pushed_at": "2026-12-03T17:31:24Z",
+   "pushed_at": "2026-12-03T18:26:32Z",
    "archived": false,
    "renamed_to": "RevolutionLA-Bot/awesome-YuE",
    "stale": false
@@ -481,13 +481,6 @@
    "archived": false,
    "renamed_to": "smthemex/ComfyUI_YuE",
    "stale": false
-  },
-  {
-   "repo": "sparaa/yue2-sidecar",
-   "tier": "green",
-   "pushed_at": "2026-09-16T16:46:54Z",
-   "archived": false,
-   "stale": true
   },
   {
    "repo": "sruckh/yue2-runpod",
