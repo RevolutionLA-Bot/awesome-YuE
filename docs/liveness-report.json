@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03",
+ "checked_at": "2026-12-04",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
  "total_repos": 76,
@@ -13,7 +13,7 @@
   {
    "repo": "0xshug0/audio.cpp",
    "tier": "green",
-   "pushed_at": "2026-12-03T18:24:09Z",
+   "pushed_at": "2026-12-04T05:11:27Z",
    "archived": false,
    "renamed_to": "0xShug0/audio.cpp",
    "stale": false
@@ -69,7 +69,7 @@
   {
    "repo": "betweentwomidnights/gary4juce",
    "tier": "green",
-   "pushed_at": "2026-12-03T14:57:34Z",
+   "pushed_at": "2026-12-04T01:36:02Z",
    "archived": false,
    "renamed_to": "betweentwomidnights/gary4juce",
    "stale": false
@@ -109,7 +109,7 @@
   {
    "repo": "comfy-org/workflow_templates",
    "tier": "green",
-   "pushed_at": "2026-12-03T15:41:16Z",
+   "pushed_at": "2026-12-04T09:20:49Z",
    "archived": false,
    "renamed_to": "Comfy-Org/workflow_templates",
    "stale": false
@@ -213,7 +213,7 @@
   {
    "repo": "igrbible/ruach_studio",
    "tier": "green",
-   "pushed_at": "2026-12-03T17:19:44Z",
+   "pushed_at": "2026-12-04T04:56:32Z",
    "archived": false,
    "renamed_to": "igrbible/Ruach_Studio",
    "stale": false
@@ -293,7 +293,7 @@
   {
    "repo": "leeaeron/yue2ui",
    "tier": "green",
-   "pushed_at": "2026-09-23T15:05:54Z",
+   "pushed_at": "2026-12-04T09:54:26Z",
    "archived": false,
    "renamed_to": "LeeAeron/YuE2UI",
    "stale": false
@@ -413,7 +413,7 @@
   {
    "repo": "revolutionla-bot/awesome-yue",
    "tier": "green",
-   "pushed_at": "2026-12-03T18:26:32Z",
+   "pushed_at": "2026-12-04T13:55:29Z",
    "archived": false,
    "renamed_to": "RevolutionLA-Bot/awesome-YuE",
    "stale": false
@@ -533,7 +533,7 @@
   {
    "repo": "timoncool/yue2-studio",
    "tier": "green",
-   "pushed_at": "2026-12-03T02:16:15Z",
+   "pushed_at": "2026-12-04T04:16:48Z",
    "archived": false,
    "renamed_to": "timoncool/YuE2-Studio",
    "stale": false
