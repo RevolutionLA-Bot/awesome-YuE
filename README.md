@@ -26,7 +26,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 > 🫀 项目活性（76 个 GitHub 仓库参与分级）：🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · 巡检 2026-12-03 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 收录标准与提交方式见 [贡献指南](CONTRIBUTING.md)。分类排序大致按热度/活跃度，仅供浏览参考。
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
-> **托管说明**：本清单同步维护于 [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) 与 [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE)（2026-11 迁至 GitCode，2026-12 起以新账号 RevolutionLA-Bot 重新提供 GitHub 版）。若你的项目 README 仍链接旧地址 `github.com/RevolutionLA/awesome-YuE`，请改为上述任一新地址。
+> **托管说明**：本清单同步维护于 [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) 与 [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE)，两处内容一致。
 
 ---
 
@@ -280,6 +280,14 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 ## 🤝 贡献 Contributing
 
 欢迎提交 PR！收录标准、格式规范与提交步骤请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)。中英文说明均可，中文优先。
+
+## 找得到我 / Find me
+
+刘昂（RevolutionLA）—— 做本地优先的 AI 工具、开源硬件和昇腾部署。这个项目在 [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) 与 [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) 同步维护。
+
+[GitHub 主页](https://github.com/RevolutionLA-Bot) · [GitCode 主页](https://gitcode.com/LLLAAAAA) · [个人站](https://revolutionla-bot.github.io/) · 公众号《理工男的内心骄傲》
+
+有问题请开 Issue；想聊聊合作，欢迎邮件 [liuang0307@foxmail.com](mailto:liuang0307@foxmail.com)。
 
 ## ⚖️ 许可 License
 

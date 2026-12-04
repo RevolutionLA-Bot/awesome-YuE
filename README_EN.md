@@ -20,7 +20,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 > 📊 **99 entries (77 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · Link health and project liveness checked weekly; report in [docs/liveness-report.json](docs/liveness-report.json)
 > 🫀 Project liveness (76 GitHub repos): 🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · checked 2026-12-03 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
-> **Hosting note**: this list is maintained on both [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) and [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) (moved to GitCode in Nov 2026; back on GitHub under the new account RevolutionLA-Bot since Dec 2026). If your README still links `github.com/RevolutionLA/awesome-YuE`, please switch to either new URL.
+> **Hosting note**: this list is maintained on both [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) and [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) — both stay in sync.
 
 ---
 
@@ -274,6 +274,14 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 ## 🤝 Contributing
 
 PRs welcome! Read [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria, formatting rules and submission steps. Both English and Chinese submissions are accepted; English is preferred here.
+
+## Find me
+
+I'm Liu Ang (RevolutionLA) — I build local-first AI tools, open hardware and Ascend/NPU deployment tooling. This project is maintained on both [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) and [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE).
+
+[GitHub profile](https://github.com/RevolutionLA-Bot) · [GitCode profile](https://gitcode.com/LLLAAAAA) · [Website](https://revolutionla-bot.github.io/) · WeChat official account:《理工男的内心骄傲》(Chinese)
+
+Questions? Open an issue. For collaborations, email [liuang0307@foxmail.com](mailto:liuang0307@foxmail.com).
 
 ## ⚖️ License
 
