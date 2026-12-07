@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04",
+ "checked_at": "2026-12-07",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
  "total_repos": 76,
@@ -13,7 +13,7 @@
   {
    "repo": "0xshug0/audio.cpp",
    "tier": "green",
-   "pushed_at": "2026-12-04T05:11:27Z",
+   "pushed_at": "2026-12-07T05:43:09Z",
    "archived": false,
    "renamed_to": "0xShug0/audio.cpp",
    "stale": false
@@ -109,7 +109,7 @@
   {
    "repo": "comfy-org/workflow_templates",
    "tier": "green",
-   "pushed_at": "2026-12-04T09:20:49Z",
+   "pushed_at": "2026-12-07T08:24:50Z",
    "archived": false,
    "renamed_to": "Comfy-Org/workflow_templates",
    "stale": false
@@ -213,7 +213,7 @@
   {
    "repo": "igrbible/ruach_studio",
    "tier": "green",
-   "pushed_at": "2026-12-04T04:56:32Z",
+   "pushed_at": "2026-12-06T23:13:56Z",
    "archived": false,
    "renamed_to": "igrbible/Ruach_Studio",
    "stale": false
@@ -221,7 +221,7 @@
   {
    "repo": "inikolax/remiqora",
    "tier": "green",
-   "pushed_at": "2026-11-30T06:52:35Z",
+   "pushed_at": "2026-12-05T06:02:50Z",
    "archived": false,
    "renamed_to": "inikolax/remiqora",
    "stale": false
@@ -293,7 +293,7 @@
   {
    "repo": "leeaeron/yue2ui",
    "tier": "green",
-   "pushed_at": "2026-12-04T09:54:26Z",
+   "pushed_at": "2026-12-05T17:50:16Z",
    "archived": false,
    "renamed_to": "LeeAeron/YuE2UI",
    "stale": false
@@ -413,7 +413,7 @@
   {
    "repo": "revolutionla-bot/awesome-yue",
    "tier": "green",
-   "pushed_at": "2026-12-04T13:55:29Z",
+   "pushed_at": "2026-12-04T13:56:06Z",
    "archived": false,
    "renamed_to": "RevolutionLA-Bot/awesome-YuE",
    "stale": false
@@ -421,7 +421,7 @@
   {
    "repo": "scragnog/hot-step-cpp",
    "tier": "green",
-   "pushed_at": "2026-12-02T17:33:12Z",
+   "pushed_at": "2026-12-04T21:29:54Z",
    "archived": false,
    "renamed_to": "scragnog/HOT-Step-CPP",
    "stale": false
@@ -533,7 +533,7 @@
   {
    "repo": "timoncool/yue2-studio",
    "tier": "green",
-   "pushed_at": "2026-12-04T04:16:48Z",
+   "pushed_at": "2026-12-06T11:53:41Z",
    "archived": false,
    "renamed_to": "timoncool/YuE2-Studio",
    "stale": false
@@ -549,7 +549,7 @@
   {
    "repo": "unlimitedediting/comfyui-yue2fast",
    "tier": "green",
-   "pushed_at": "2026-11-25T04:47:01Z",
+   "pushed_at": "2026-12-06T22:07:31Z",
    "archived": false,
    "renamed_to": "UnlimitedEditing/ComfyUI-YuE2Fast",
    "stale": false
@@ -605,7 +605,7 @@
   {
    "repo": "yeufonic/yeufonic",
    "tier": "green",
-   "pushed_at": "2026-12-03T13:20:36Z",
+   "pushed_at": "2026-12-06T21:03:39Z",
    "archived": false,
    "renamed_to": "yeufonic/yeufonic",
    "stale": false
