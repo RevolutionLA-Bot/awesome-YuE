@@ -54,9 +54,9 @@ README 顶部已有「🚀 快速选择 Quick Picks」决策表——这是全�
 
 ## 2. 阶段二：拿反向链接（最高杠杆，重点投入）
 
-### 2.1 官方仓库 `multimodal-art-projection/YuE` ⭐⭐⭐ — PR **#203** 已提交，待维护者合并
+### 2.1 官方仓库 `multimodal-art-projection/YuE` ⭐⭐⭐ — PR #203 已合并；⚠️ 但链接因原账号注销而 404，需换新地址重提
 
-> 已完成：fork → 分支 `add-awesome-yue-link` → README "Models and resources" 段 +1 行 → PR 已开。状态追踪：https://github.com/multimodal-art-projection/YuE/pull/203
+> 2026-12-16 复核：官方 README 已包含 `Community-maintained tools and integrations: [awesome-YuE](https://github.com/RevolutionLA/awesome-YuE)`（PR #203 已合并）。**问题**：旧账号已注销，该链接现为死链。下一步：重新提 PR 把该行改为 https://github.com/RevolutionLA-Bot/awesome-YuE ，并附 GitCode 镜像 https://gitcode.com/LLLAAAAA/awesome-YuE 。
 
 **不要只发 Issue，要提 PR。** PR 比 Issue 的转化率高一个量级——维护者只需点合并。
 
@@ -230,7 +230,7 @@ https://gitcode.com/LLLAAAAA/awesome-YuE
 
 **第 1 周（基建 + 最高杠杆）**
 - [x] 配置 topics / About / social preview（§1）
-- [x] 向官方仓库提 PR（§2.1）——PR #203 已提交
+- [x] 向官方仓库提 PR（§2.1）——已合并，但旧账号注销致链接失效，需换新地址重提
 - [ ] HF 模型卡 Discussion（§2.2）
 
 **第 2–3 周（外链 + 首篇内容）**

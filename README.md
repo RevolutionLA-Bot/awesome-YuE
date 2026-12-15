@@ -22,8 +22,8 @@ YuE（乐）是 [m-a-p](https://github.com/multimodal-art-projection) 团队开�
 
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
-> 📊 **收录 99 条（77 个 GitHub 项目 + 模型权重/教程/云服务）**，其中 12 条停更条目已移入[归档](#-归档-archive) · 最近更新见 [提交历史](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · 链接有效性与项目活性每周巡检，报告存 [docs/liveness-report.json](docs/liveness-report.json)
-> 🫀 项目活性（76 个 GitHub 仓库参与分级）：🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · 巡检 2026-12-07 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
+> 📊 **收录 107 条（85 个 GitHub 项目 + 模型权重/教程/云服务）**，其中 12 条停更条目已移入[归档](#-归档-archive) · 最近更新见 [提交历史](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · 链接有效性与项目活性每周巡检，报告存 [docs/liveness-report.json](docs/liveness-report.json)
+> 🫀 项目活性（76 个 GitHub 仓库参与分级）：🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · 巡检 2026-12-15 · 分级只看活跃度，不看推荐度，阈值见 [贡献指南](CONTRIBUTING.md#-维护约定--maintenance) · 明细 [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 收录标准与提交方式见 [贡献指南](CONTRIBUTING.md)。分类排序大致按热度/活跃度，仅供浏览参考。
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
 > **托管说明**：本清单同步维护于 [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) 与 [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE)，两处内容一致。
@@ -96,15 +96,18 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [WildSongBench](https://huggingface.co/datasets/m-a-p/WildSongBench) | 官方全曲生成基准：192 条中英提示词（94 中 / 98 英），含评测协议与复现脚本 | CC BY-NC 4.0 |
 | [m-a-p/SheetSage2](https://huggingface.co/m-a-p/SheetSage2) | 官方音频转谱模型（MERT2 编码器），输出可编辑 ABC/MIDI；翻唱与乐谱编辑用 | CC BY-NC 4.0 |
 | [m-a-p/MERT-v2-FullSong](https://huggingface.co/m-a-p/MERT-v2-FullSong) · [MERT-v2-30s](https://huggingface.co/m-a-p/MERT-v2-30s) | MERT2 音乐理解模型：全曲/30 秒版本，SheetSage2 编码器与 YuE2 评测用 | CC BY-NC 4.0 |
-| [Comfy-Org/YuE2](https://huggingface.co/Comfy-Org/YuE2) | ComfyUI 官方合作的一体化 checkpoint（`yue2_3b_bf16.safetensors`，约 7.8 GB） | ComfyUI 专用 |
+| [Comfy-Org/YuE2](https://huggingface.co/Comfy-Org/YuE2) | ComfyUI 官方重打包权重：`yue2_3b_bf16`（约 7.26 GiB）、`yue2_3b_int8_convrot`（约 3.69 GB）与 `audio_encoders/sheetsage2_bf16`（约 1.29 GB）；HF 下载 13 万+、趋势榜 #38 | CC BY-NC 4.0 |
 | [官方文档 docs/generation.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/generation.md) | YuE2 生成指南：`SongRequest` / `GenerationConfig` / 符号乐谱编辑 / 产物与可复现性 | — |
 | [官方 Cover 指南 docs/covers.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/covers.md) | SheetSage2 转写参考录音 → ABC 旋律 → `cot="melody"` 换歌词/风格；含完整命令与示例 | — |
 | [官方评测协议 docs/benchmarks.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/benchmarks.md) | WildSongBench、翻唱与乐谱编辑的评测方法；含 Suno v5/v6 对比与复现说明 | — |
 | [官方内置 Skill：yue2-music](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) | Agent Skill **v1.2.0（2026-09-25）**：新增纯音乐生成与纯音乐翻唱，支持 ABC/参考录音；含 `run_yue2.py` 与 instrumental 子技能 | — |
+| [Release yue2-v0.1.6](https://github.com/multimodal-art-projection/YuE/releases/tag/yue2-v0.1.6) | 官方发布包：`yue2_infer` wheel、yue2-music Skill v1.2.0；旧版 release 仍可复现 | 2026.09 |
 
 > **许可提醒**：YuE2 的代码、Agent Skill 与文档为 Apache-2.0；模型权重为 **CC BY-NC 4.0**（个人与创作者可免费使用并商业化产出，企业商用权重需联系官方）。
 
-> **YuE2 架构速览**：2.2B AR 语言模型负责歌曲规划与语义 token（`full`/`melody`/`off` 三种 CoT 模式）→ 1.5B NAR flow-matching 分支生成 64 通道 VAE latent → 48 kHz 立体声 VAE 解码输出；支持 vLLM 加速、CUDA Graph、权重 offload。
+> **YuE2 架构速览**：约 3B 参数的 **AR–NAR Mixture-of-Transformers**——自回归生成符号乐谱（ABC）与语义 token，flow matching 生成声学 latent，VAE 解码为 48 kHz 立体声。`full`/`melody`/`off` 三种 CoT 模式，也可直接提供自定义 ABC 乐谱；官方推荐 Linux + Python 3.12 + **24 GB 显存**（BF16），低显存/Windows/AMD/Apple 路径见 [docs/hardware.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/hardware.md)。
+
+> **评测速览**（WildSongBench，192 条提示词，2026-09-12）：YuE2 best-of-8 **6.9632** SongBench Avg（全部 17 个评测设置中的最高均值），标准 YuE2 6.7316；参照 Suno v5 6.8721 · Mureka 9 6.9377 · Suno v5.5 6.7150 · ACE-Step 1.5 6.0118 · YuE1 4.9165。零样本翻唱 **CLEWS 0.647 mAP**（948 首）。RTX 4090 实测约 71 秒出 3.5 分钟成品。详见 [docs/benchmarks.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/benchmarks.md)。
 
 ## 🖥️ 图形界面 GUI
 
@@ -125,6 +128,10 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [CodeCat04/Whiskerwave-Studio](https://github.com/CodeCat04/Whiskerwave-Studio) | 本地优先的 YuE2 生成 GUI + Ollama 辅助作词 | — | — |
 | [DocShotgun/ds-yue-webui](https://github.com/DocShotgun/ds-yue-webui) | YuE2 WebUI：生成 / 翻唱 / 编辑 | — | — |
 | [LeeAeron/YuE2UI](https://github.com/LeeAeron/YuE2UI) | YuE2 桌面应用（深度改版独立开发，暂未公开源码） | Windows 10/11 | Apache-2.0 |
+| [leemysw/yovoice](https://github.com/leemysw/yovoice) | 本地 AI 音频/音乐工作室（macOS & Windows）：TTS、YuE2 出歌与乐谱、音效生成（2.6k★） | macOS/Win | — |
+| [saddam213/AmuseAI](https://github.com/saddam213/AmuseAI) | 一体化本地创作套件：图像/视频/音乐/语音，内置 YuE2（796★） | — | — |
+| [kanaworksai-hue/audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp) | 面向 Claude Code 等 agent 的本地音乐 MCP 服务器，后端 YuE2（752★） | — | — |
+| [kigner/audio.cpp-webui](https://github.com/kigner/audio.cpp-webui) | audio.cpp 的完整 WebUI：YuE2 任务、模型管理与批量生成（454★） | — | — |
 
 ## ⚡ 量化与推理加速 Quantization & Acceleration
 
@@ -132,8 +139,10 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | 项目 | 说明 | 备注 |
 |---|---|---|
-| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | 通用 C++/GGML 音频推理引擎（3.6k★）：YuE2 支持 ABC 规划、AR/NAR LoRA、SheetSage2 转谱；BF16/Q8/Q4，NVIDIA/AMD/Metal/CPU | Apache-2.0 |
+| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | 通用 C++/GGML 音频推理引擎（4.8k★）：YuE2 支持 ABC 规划、AR/NAR LoRA、SheetSage2 转谱；BF16/Q8/Q4，NVIDIA/AMD/Metal/CPU | Apache-2.0 |
 | [NoizAI/YuE2-Turbo](https://github.com/NoizAI/YuE2-Turbo) | YuE2 高并发推理与在线服务工具包：同模型同配方，单首 1.68× 提速、并发 3.31× 提升 | Apache-2.0 |
+| [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) | 多模态推理框架（8.4k★），已有 YuE2-3B 支持与示例 | Apache-2.0 |
+| [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) | SGLang 多模态 serving 运行时（2.2k★），提供 YuE2 cookbook | Apache-2.0 |
 | [audio-cpp/Yue2-3B-GGUF](https://huggingface.co/audio-cpp/Yue2-3B-GGUF) | audio.cpp 官方 YuE2 GGUF：BF16/Q8_0/Q4_0 主模型 + F32/F16 VAE + sidecar；含 CLI/WebUI 示例 | CC BY-NC 4.0 |
 | [Serveurperso/YuE2-GGUF](https://huggingface.co/Serveurperso/YuE2-GGUF) | yue2.cpp 预量化 GGUF 套件（Q8 3.81 GB + VAE 530 MB，整套约 5.4 GB）；含 MERT2 / SheetSage2 / realaudio tokenizer | CC BY-NC 4.0 |
 | [VincentGOURBIN/yue2-mlx-packs](https://huggingface.co/VincentGOURBIN/yue2-mlx-packs) | YuE2-3B 的 MLX 预量化包（int4-mixed-head 2.5 GB / qint8-all-head 3.5 GB / int4-head 4.4 GB），引擎下载时 SHA-256 校验 | CC BY-NC 4.0 |
@@ -197,6 +206,8 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 |---|---|---|
 | [Starnodes2024/ComfyUI-YuE2-Trainer](https://github.com/Starnodes2024/ComfyUI-YuE2-Trainer) | ComfyUI 内训练 YuE2 风格 LoRA（NAR 分支，24GB 显存推荐），输出 ComfyUI 原生格式 | — |
 | [Starnodes2024/ComfyUI-YuE2-Trainer](https://github.com/Starnodes2024/ComfyUI-YuE2-Trainer) | 在 ComfyUI 内分别训练 NAR 声学 MODEL LoRA 与 AR planner CLIP LoRA，可直接给原生 YuE2 节点加载 | Apache-2.0 |
+| [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) | 通用扩散/音频微调工具箱（12.9k★），支持 YuE2-3B | — |
+| [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | 魔搭推理/训练框架（13.5k★），2026-09 起支持 YuE2 | Apache-2.0 |
 | [Mothersuperior/YuE2-instrumental-cot-full-loras](https://huggingface.co/Mothersuperior/YuE2-instrumental-cot-full-loras) | 纯音乐 AR LoRA（rank 64，2.7k 首器乐 + SheetSage2 ABC 训练），配合 `cot="full"` 生成有段落规划的纯音乐 | CC BY-NC 4.0 |
 | [scragnog/YuE2-GGUF](https://huggingface.co/scragnog/YuE2-GGUF) | HOT-Step 联合 AR/NAR 训练用 `int8_convrot` 基座（非推理 GGUF），配套原生 C++ 训练器 | CC BY-NC 4.0 |
 
@@ -239,6 +250,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - **HyperAI 云端 Notebook**：[YuE2-3B 教程](https://next.hyper.ai/cn/notebooks/yue2-3b-frontier-open-music-generation) — 带 Gradio Create/Cover 两个标签页，适合没有本地显卡的用户。
 - **ComfyUI Wiki：YuE2-3B 介绍与原生支持**：[comfyui-wiki.com/en/news/2026-09-11-yue2-3b](https://comfyui-wiki.com/en/news/2026-09-11-yue2-3b) — 含 ComfyUI 依赖冲突（PyTorch/Transformers 版本 pin）注意事项。
 - **DeepWiki：YuE 代码解读**：[deepwiki.com/multimodal-art-projection/YuE](https://deepwiki.com/multimodal-art-projection/YuE) — `YuE2Pipeline` 架构、AR/NAR/VAE 模块与后端加速的可视化文档。
+- **音乐创作 Agent Skills**：[jtydhr88/music-composition-skills](https://github.com/jtydhr88/music-composition-skills) — 一组作曲/编曲 skills，可把一段描述编译成 Suno 提示词、YuE2 乐谱或音符文件。
 - **显存速查（YuE2）**：24GB+ → 官方 BF16；12–16GB → Q8 GGUF / FP8；8GB → Q4/Q8 GGUF（audio.cpp / yue2.cpp，社区实测 8–9GB）；Mac → MLX / audio.cpp Metal。YuE1 的 YuEGP / YuE-UI 不能加载 YuE2。
 
 ## 🗄️ 归档 Archive
@@ -266,7 +278,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | 项目 | 说明 |
 |---|---|
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 另一个开源音乐生成基础模型（13.8k★），常与 YuE2 对比/搭配；remiqora、HOT-Step 把两者集成在同一界面 |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 另一个开源音乐生成基础模型（16k★），常与 YuE2 对比/搭配；remiqora、HOT-Step 把两者集成在同一界面 |
 | [inikolax/remiqora](https://github.com/inikolax/remiqora) | 统一 ACE-Step 1.5 与 YuE2-3B 的本地工作室（v0.4.1）：YuE2 走 audio.cpp 原生服务，含 Demucs 分轨、多轨编辑器与 LoRA 训练 UI |
 
 ## 👥 社区 Community
@@ -275,6 +287,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - [官方 Discord](https://discord.gg/ssAyWMnMzu) — YuE2 社区讨论与作品分享。
 - [Hugging Face m-a-p 组织](https://huggingface.co/m-a-p) — 权重、数据集与模型卡。
 - [map-yue2.github.io](https://map-yue2.github.io/) — 在线试听 Demo。
+- [YuE2 Music Arena](https://arena.3-148-255-99.sslip.io:8080) — 官方盲听对比实验（YuE2 vs 闭源系统），匿名 A/B 投票、无需账号。
 - **里程碑（2026-09）**：YuE2 登 GitHub Trending #1、Hugging Face Text-to-Audio Trending #1（官方 README 徽章）。
 
 ## 🤝 贡献 Contributing

@@ -17,8 +17,8 @@
 
 YuE (乐) is an open-source full-song music generation foundation model by the [m-a-p](https://github.com/multimodal-art-projection) team (lyrics2song) — often called "open-source Suno". Since its release in January 2025 the community has built a rich ecosystem of UIs, quantized runtimes, ComfyUI nodes, local ports and music-production workflows. YuE2 (September 2026) adds symbolic planning with editable ABC scores, zero-shot covers, instrumental generation and agentic music editing; the ecosystem now spans GGUF/C++ runtimes, LoRA training, DAW integration and mobile. This repo curates the best of the **YuE / YuE2 ecosystem**.
 
-> 📊 **99 entries (77 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · Link health and project liveness checked weekly; report in [docs/liveness-report.json](docs/liveness-report.json)
-> 🫀 Project liveness (76 GitHub repos): 🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · checked 2026-12-07 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
+> 📊 **107 entries (85 GitHub projects + model weights, tutorials and hosted services)**, 12 stale ones moved to the [Archive](#-archive) · Recent changes in [commit history](https://gitcode.com/LLLAAAAA/awesome-YuE/commits/main) · Link health and project liveness checked weekly; report in [docs/liveness-report.json](docs/liveness-report.json)
+> 🫀 Project liveness (76 GitHub repos): 🟢 63 · 🟡 1 · 🔴 12 · ⚪ 0 · checked 2026-12-15 · tiers measure activity, not recommendation; thresholds in [CONTRIBUTING](CONTRIBUTING.md#-维护约定--maintenance); details in [liveness-report.json](docs/liveness-report.json) <!-- liveness:stats -->
 > 📌 See [CONTRIBUTING.md](CONTRIBUTING.md) for inclusion criteria. Categories are loosely ordered by popularity/activity.
 > **Hosting note**: this list is maintained on both [GitCode](https://gitcode.com/LLLAAAAA/awesome-YuE) and [GitHub](https://github.com/RevolutionLA-Bot/awesome-YuE) — both stay in sync.
 
@@ -90,15 +90,18 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [WildSongBench](https://huggingface.co/datasets/m-a-p/WildSongBench) | Official full-song benchmark: 192 Chinese/English prompts (94 zh / 98 en), evaluation protocol and reproduction scripts | CC BY-NC 4.0 |
 | [m-a-p/SheetSage2](https://huggingface.co/m-a-p/SheetSage2) | Official audio-to-score model (MERT2 encoder) producing editable ABC/MIDI; used for covers and score editing | CC BY-NC 4.0 |
 | [m-a-p/MERT-v2-FullSong](https://huggingface.co/m-a-p/MERT-v2-FullSong) · [MERT-v2-30s](https://huggingface.co/m-a-p/MERT-v2-30s) | MERT2 music-understanding models (full-song / 30s): SheetSage2 encoder and YuE2 evaluation | CC BY-NC 4.0 |
-| [Comfy-Org/YuE2](https://huggingface.co/Comfy-Org/YuE2) | All-in-one checkpoint built with the ComfyUI team (`yue2_3b_bf16.safetensors`, ~7.8 GB) | ComfyUI-specific |
+| [Comfy-Org/YuE2](https://huggingface.co/Comfy-Org/YuE2) | Official ComfyUI repackaged weights: `yue2_3b_bf16` (~7.26 GiB), `yue2_3b_int8_convrot` (~3.69 GB) and `audio_encoders/sheetsage2_bf16` (~1.29 GB); 133k+ HF downloads, trending #38 | CC BY-NC 4.0 |
 | [Official docs: docs/generation.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/generation.md) | YuE2 generation guide: `SongRequest` / `GenerationConfig` / symbolic score editing / reproducibility | — |
 | [Official cover guide: docs/covers.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/covers.md) | Transcribe a reference recording with SheetSage2 → edit ABC melody → `cot="melody"` to re-sing with new lyrics/style; full commands and examples | — |
 | [Official evaluation: docs/benchmarks.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/benchmarks.md) | WildSongBench, cover and score-editing evaluation; Suno v5/v6 comparison and reproduction notes | — |
 | [Official built-in Skill: yue2-music](https://github.com/multimodal-art-projection/YuE/tree/main/skills/yue2-music) | Agent Skill **v1.2.0 (2026-09-25)**: adds instrumental generation and instrumental covers from ABC/reference audio; includes `run_yue2.py` and the instrumental sub-skill | — |
+| [Release yue2-v0.1.6](https://github.com/multimodal-art-projection/YuE/releases/tag/yue2-v0.1.6) | Official release: `yue2_infer` wheel, yue2-music Skill v1.2.0; earlier releases remain reproducible | 2026.09 |
 
 > **License note**: YuE2 code, Agent Skill and docs are Apache-2.0; model weights are **CC BY-NC 4.0** (free for personal/creator use including monetized outputs; companies need a commercial weight license from the authors).
 
-> **YuE2 architecture at a glance**: a 2.2B AR language model plans the song and semantic tokens (`full`/`melody`/`off` CoT modes) → a 1.5B NAR flow-matching branch generates 64-channel VAE latents → a 48 kHz stereo VAE decodes the output; supports vLLM acceleration, CUDA Graph and weight offload.
+> **YuE2 architecture at a glance**: a ~3B **AR–NAR Mixture-of-Transformers** — autoregressive generation of the symbolic score (ABC) and semantic tokens, flow matching for acoustic latents, and a VAE decoding to 48 kHz stereo. CoT modes `full` / `melody` / `off`, or supply your own ABC score. Official setup: Linux + Python 3.12 + **24 GB VRAM** (BF16); low-memory/Windows/AMD/Apple paths in [docs/hardware.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/hardware.md).
+
+> **Benchmarks at a glance** (WildSongBench, 192 prompts, 2026-09-12): YuE2 best-of-8 **6.9632** SongBench Avg (the highest mean among all 17 evaluated settings), standard YuE2 6.7316; for reference Suno v5 6.8721 · Mureka 9 6.9377 · Suno v5.5 6.7150 · ACE-Step 1.5 6.0118 · YuE1 4.9165. Zero-shot covers: **CLEWS 0.647 mAP** (948 works). RTX 4090: a 3.5-minute song in ~71 s. Details in [docs/benchmarks.md](https://github.com/multimodal-art-projection/YuE/blob/main/docs/benchmarks.md).
 
 ## 🖥️ GUIs
 
@@ -119,6 +122,10 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 | [CodeCat04/Whiskerwave-Studio](https://github.com/CodeCat04/Whiskerwave-Studio) | Local-first YuE2 generation GUI + Ollama-assisted lyric writing | — | — |
 | [DocShotgun/ds-yue-webui](https://github.com/DocShotgun/ds-yue-webui) | YuE2 WebUI: generate / cover / edit | — | — |
 | [LeeAeron/YuE2UI](https://github.com/LeeAeron/YuE2UI) | YuE2 desktop app | — | Apache-2.0 |
+| [leemysw/yovoice](https://github.com/leemysw/yovoice) | Local AI audio & music studio (macOS & Windows): TTS, YuE2 songs and scores, sound effects (2.6k★) | macOS/Win | — |
+| [saddam213/AmuseAI](https://github.com/saddam213/AmuseAI) | All-in-one local creation suite: images/video/music/speech with YuE2 built in (796★) | — | — |
+| [kanaworksai-hue/audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp) | Local music MCP server for Claude Code and other agents, backed by YuE2 (752★) | — | — |
+| [kigner/audio.cpp-webui](https://github.com/kigner/audio.cpp-webui) | Full WebUI for audio.cpp: YuE2 jobs, model management and batch generation (454★) | — | — |
 
 ## ⚡ Quantization & Acceleration
 
@@ -126,8 +133,10 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | Project | Description | Notes |
 |---|---|---|
-| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | General C++/GGML audio inference engine (3.6k★): YuE2 with ABC planning, AR/NAR LoRA and SheetSage2 transcription; BF16/Q8/Q4 on NVIDIA/AMD/Metal/CPU | Apache-2.0 |
+| [0xShug0/audio.cpp](https://github.com/0xShug0/audio.cpp) | General C++/GGML audio inference engine (4.8k★): YuE2 with ABC planning, AR/NAR LoRA and SheetSage2 transcription; BF16/Q8/Q4 on NVIDIA/AMD/Metal/CPU | Apache-2.0 |
 | [NoizAI/YuE2-Turbo](https://github.com/NoizAI/YuE2-Turbo) | YuE2 high-concurrency inference & serving toolkit: same model, same recipe — 1.68× per-song speedup, 3.31× concurrency | Apache-2.0 |
+| [vllm-project/vllm-omni](https://github.com/vllm-project/vllm-omni) | Omni-modal inference framework (8.4k★) with YuE2-3B support and examples | Apache-2.0 |
+| [sgl-project/sglang-omni](https://github.com/sgl-project/sglang-omni) | SGLang omni-modal serving runtime (2.2k★) with a YuE2 cookbook | Apache-2.0 |
 | [audio-cpp/Yue2-3B-GGUF](https://huggingface.co/audio-cpp/Yue2-3B-GGUF) | Official audio.cpp YuE2 GGUF: BF16/Q8_0/Q4_0 main model + F32/F16 VAE + sidecars; CLI/WebUI examples included | CC BY-NC 4.0 |
 | [Serveurperso/YuE2-GGUF](https://huggingface.co/Serveurperso/YuE2-GGUF) | Pre-quantized GGUF set for yue2.cpp (Q8 3.81 GB + VAE 530 MB, ~5.4 GB total); includes MERT2 / SheetSage2 / realaudio tokenizer | CC BY-NC 4.0 |
 | [VincentGOURBIN/yue2-mlx-packs](https://huggingface.co/VincentGOURBIN/yue2-mlx-packs) | Pre-quantized MLX packs for YuE2-3B (int4-mixed-head 2.5 GB / qint8-all-head 3.5 GB / int4-head 4.4 GB), SHA-256 verified on download | CC BY-NC 4.0 |
@@ -191,6 +200,8 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 |---|---|---|
 | [Starnodes2024/ComfyUI-YuE2-Trainer](https://github.com/Starnodes2024/ComfyUI-YuE2-Trainer) | Train a YuE2 style LoRA inside ComfyUI (NAR branch, 24GB VRAM recommended), native ComfyUI format output | — |
 | [Starnodes2024/ComfyUI-YuE2-Trainer](https://github.com/Starnodes2024/ComfyUI-YuE2-Trainer) | Train NAR acoustic MODEL LoRAs and AR planner CLIP LoRAs separately inside ComfyUI; loadable by the native YuE2 nodes | Apache-2.0 |
+| [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) | General diffusion/audio fine-tuning toolkit (12.9k★) with YuE2-3B support | — |
+| [modelscope/DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | ModelScope inference/training framework (13.5k★) with YuE2 support since 2026-09 | Apache-2.0 |
 | [Mothersuperior/YuE2-instrumental-cot-full-loras](https://huggingface.co/Mothersuperior/YuE2-instrumental-cot-full-loras) | Instrumental AR LoRA (rank 64, trained on 2.7k instrumental tracks + SheetSage2 ABC); use with `cot="full"` for section-planned instrumentals | CC BY-NC 4.0 |
 | [scragnog/YuE2-GGUF](https://huggingface.co/scragnog/YuE2-GGUF) | HOT-Step `int8_convrot` base for joint AR/NAR training (training-only GGUF) with the native C++ trainer | CC BY-NC 4.0 |
 
@@ -233,6 +244,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - **HyperAI cloud notebook**: [YuE2-3B tutorial](https://next.hyper.ai/cn/notebooks/yue2-3b-frontier-open-music-generation) — Gradio Create/Cover tabs; useful without a local GPU.
 - **ComfyUI Wiki: YuE2-3B intro and native support**: [comfyui-wiki.com/en/news/2026-09-11-yue2-3b](https://comfyui-wiki.com/en/news/2026-09-11-yue2-3b) — includes ComfyUI dependency conflict notes (PyTorch/Transformers version pins).
 - **DeepWiki: YuE code walkthrough**: [deepwiki.com/multimodal-art-projection/YuE](https://deepwiki.com/multimodal-art-projection/YuE) — visualized docs for `YuE2Pipeline` architecture, AR/NAR/VAE modules and backend acceleration.
+- **Music composition agent skills**: [jtydhr88/music-composition-skills](https://github.com/jtydhr88/music-composition-skills) — a set of composing/arranging skills that compile a description into a Suno prompt, a score for YuE2, or a note file.
 - **VRAM cheat sheet (YuE2)**: 24GB+ → official BF16; 12–16GB → Q8 GGUF / FP8; 8GB → Q4/Q8 GGUF (audio.cpp / yue2.cpp, community reports 8–9GB); Mac → MLX / audio.cpp Metal. YuE1's YuEGP / YuE-UI cannot load YuE2.
 
 ## 🗄️ Archive
@@ -260,7 +272,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 
 | Project | Description |
 |---|---|
-| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Another open-source music generation foundation model (13.8k★), often compared/combined with YuE2; remiqora and HOT-Step integrate both in one UI |
+| [ACE-Music/ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Another open-source music generation foundation model (16k★), often compared/combined with YuE2; remiqora and HOT-Step integrate both in one UI |
 | [inikolax/remiqora](https://github.com/inikolax/remiqora) | Local studio unifying ACE-Step 1.5 and YuE2-3B (v0.4.1): YuE2 runs on audio.cpp's native server, with Demucs stems, a multitrack editor and a LoRA training UI |
 
 ## 👥 Community
@@ -269,6 +281,7 @@ YuE (乐) is an open-source full-song music generation foundation model by the [
 - [Official Discord](https://discord.gg/ssAyWMnMzu) — YuE2 community discussion and sharing.
 - [Hugging Face m-a-p org](https://huggingface.co/m-a-p) — weights, datasets and model cards.
 - [map-yue2.github.io](https://map-yue2.github.io/) — online listening demo.
+- [YuE2 Music Arena](https://arena.3-148-255-99.sslip.io:8080) — the official blind listening study (YuE2 vs proprietary systems); anonymous A/B votes, no account needed.
 - **Milestone (2026-09)**: YuE2 reached GitHub Trending #1 and Hugging Face Text-to-Audio Trending #1 (official README badges).
 
 ## 🤝 Contributing
