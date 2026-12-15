@@ -35,10 +35,31 @@ Thanks for your interest in contributing to **Awesome YuE**! This repo curates t
 
 ### 方式一：Issue（推荐新手）
 
-1. 打开 [New Issue](../../issues/new)；
-2. 选择 **"收录建议 · Submission"** 模板；
-3. 填写项目链接、简介、分类建议；
-4. 维护者会尽快审核并收录。
+> ⚠️ GitCode 不渲染 GitHub 的 Issue 表单（`.github/ISSUE_TEMPLATE/submission.yml` 只在
+> GitHub 上生效），所以「选模板」这一步在这里没有。下面是同一份字段的纯文本版本：
+> 打开 [New Issue](../../issues/new)，把它整块粘进正文，按提示填好即可。
+
+```markdown
+**项目链接 · Project URL**
+https://…
+
+**一句话说明 · One-line description**（≤50 字，中文优先）
+它是什么？解决了什么问题？
+
+**建议分类 · Suggested category**
+界面 / 量化与加速 / ComfyUI 节点 / 移植（Mac·MLX）/ 教程 / 云服务 / 其他
+
+**许可证 · License**
+Apache-2.0 / MIT / GPL-3.0 / —（无 LICENSE 文件填「—」）
+
+**自查清单 · Checklist**
+- [ ] 项目与 YuE / YuE2 直接相关
+- [ ] 仓库公开可访问，README 完整
+- [ ] 近 6 个月有维护活动（经典存档项目请注明）
+- [ ] 非无实质改动的 fork
+```
+
+维护者会尽快审核并收录。
 
 ### 方式二：Pull Request（推荐熟悉 Git 的贡献者）
 
