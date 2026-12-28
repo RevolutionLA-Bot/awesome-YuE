@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26",
+ "checked_at": "2026-12-28",
  "source": "scripts/liveness.py",
  "tiers_defined_in": "CONTRIBUTING.md#-维护约定--maintenance",
  "total_repos": 90,
@@ -13,7 +13,7 @@
   {
    "repo": "0xshug0/audio.cpp",
    "tier": "green",
-   "pushed_at": "2026-12-26T01:43:47Z",
+   "pushed_at": "2026-12-28T07:14:23Z",
    "archived": false,
    "renamed_to": "0xShug0/audio.cpp",
    "stale": false
@@ -109,7 +109,7 @@
   {
    "repo": "comfy-org/workflow_templates",
    "tier": "green",
-   "pushed_at": "2026-12-25T13:53:09Z",
+   "pushed_at": "2026-12-26T18:05:39Z",
    "archived": false,
    "renamed_to": "Comfy-Org/workflow_templates",
    "stale": false
@@ -181,7 +181,7 @@
   {
    "repo": "engival/yue2.cpp",
    "tier": "green",
-   "pushed_at": "2026-12-26T00:03:26Z",
+   "pushed_at": "2026-12-27T21:58:08Z",
    "archived": false,
    "renamed_to": "engival/yue2.cpp",
    "stale": false
@@ -213,7 +213,7 @@
   {
    "repo": "igrbible/ruach_studio",
    "tier": "green",
-   "pushed_at": "2026-12-26T00:25:38Z",
+   "pushed_at": "2026-12-28T07:25:43Z",
    "archived": false,
    "renamed_to": "igrbible/Ruach_Studio",
    "stale": false
@@ -221,7 +221,7 @@
   {
    "repo": "inikolax/remiqora",
    "tier": "green",
-   "pushed_at": "2026-12-19T06:04:26Z",
+   "pushed_at": "2026-12-26T06:02:57Z",
    "archived": false,
    "renamed_to": "inikolax/remiqora",
    "stale": false
@@ -261,7 +261,7 @@
   {
    "repo": "jplenio/plenio-music-production-system",
    "tier": "green",
-   "pushed_at": "2026-12-22T18:37:28Z",
+   "pushed_at": "2026-12-26T15:16:34Z",
    "archived": false,
    "renamed_to": "jplenio/Plenio-Music-Production-System",
    "stale": false
@@ -277,7 +277,7 @@
   {
    "repo": "kanaworksai-hue/audio-studio-mcp",
    "tier": "green",
-   "pushed_at": "2026-12-11T15:14:25Z",
+   "pushed_at": "2026-12-28T01:52:21Z",
    "archived": false,
    "renamed_to": "kanaworksai-hue/audio-studio-mcp",
    "stale": false
@@ -293,7 +293,7 @@
   {
    "repo": "khromov/yue2-web",
    "tier": "green",
-   "pushed_at": "2026-12-26T00:58:29Z",
+   "pushed_at": "2026-12-27T06:24:14Z",
    "archived": false,
    "renamed_to": "khromov/yue2-web",
    "stale": false
@@ -349,7 +349,7 @@
   {
    "repo": "leemysw/yovoice",
    "tier": "green",
-   "pushed_at": "2026-12-25T11:11:20Z",
+   "pushed_at": "2026-12-28T03:50:45Z",
    "archived": false,
    "renamed_to": "leemysw/yovoice",
    "stale": false
@@ -381,7 +381,7 @@
   {
    "repo": "modelscope/diffsynth-studio",
    "tier": "green",
-   "pushed_at": "2026-12-23T03:57:07Z",
+   "pushed_at": "2026-12-28T05:46:34Z",
    "archived": false,
    "renamed_to": "modelscope/DiffSynth-Studio",
    "stale": false
@@ -413,7 +413,7 @@
   {
    "repo": "noizai/yue2-turbo",
    "tier": "green",
-   "pushed_at": "2026-11-19T13:53:12Z",
+   "pushed_at": "2026-12-26T04:52:37Z",
    "archived": false,
    "renamed_to": "NoizAI/YuE2-Turbo",
    "stale": false
@@ -453,7 +453,7 @@
   {
    "repo": "ostris/ai-toolkit",
    "tier": "green",
-   "pushed_at": "2026-12-25T22:59:41Z",
+   "pushed_at": "2026-12-26T17:22:54Z",
    "archived": false,
    "renamed_to": "ostris/ai-toolkit",
    "stale": false
@@ -501,7 +501,7 @@
   {
    "repo": "revolutionla-bot/awesome-yue",
    "tier": "green",
-   "pushed_at": "2026-12-26T01:44:54Z",
+   "pushed_at": "2026-12-26T01:49:28Z",
    "archived": false,
    "renamed_to": "RevolutionLA-Bot/awesome-YuE",
    "stale": false
@@ -517,7 +517,7 @@
   {
    "repo": "scragnog/hot-step-cpp",
    "tier": "green",
-   "pushed_at": "2026-12-24T10:56:44Z",
+   "pushed_at": "2026-12-27T12:43:54Z",
    "archived": false,
    "renamed_to": "scragnog/HOT-Step-CPP",
    "stale": false
@@ -549,7 +549,7 @@
   {
    "repo": "sgl-project/sglang-omni",
    "tier": "green",
-   "pushed_at": "2026-12-26T01:31:58Z",
+   "pushed_at": "2026-12-28T07:35:09Z",
    "archived": false,
    "renamed_to": "sgl-project/sglang-omni",
    "stale": false
@@ -613,7 +613,7 @@
   {
    "repo": "t8mars/comfyui-yue2-t8",
    "tier": "green",
-   "pushed_at": "2026-12-17T15:34:46Z",
+   "pushed_at": "2026-12-27T16:55:43Z",
    "archived": false,
    "renamed_to": "T8mars/Comfyui-YuE2-T8",
    "stale": false
@@ -637,7 +637,7 @@
   {
    "repo": "timoncool/yue2-studio",
    "tier": "green",
-   "pushed_at": "2026-12-25T10:31:26Z",
+   "pushed_at": "2026-12-27T10:16:22Z",
    "archived": false,
    "renamed_to": "timoncool/YuE2-Studio",
    "stale": false
@@ -669,7 +669,7 @@
   {
    "repo": "vanch007/mlx-yue",
    "tier": "green",
-   "pushed_at": "2026-12-24T00:10:13Z",
+   "pushed_at": "2026-12-26T15:27:41Z",
    "archived": false,
    "renamed_to": "vanch007/mlx-Yue",
    "stale": false
@@ -693,7 +693,7 @@
   {
    "repo": "vllm-project/vllm-omni",
    "tier": "green",
-   "pushed_at": "2026-12-26T01:40:33Z",
+   "pushed_at": "2026-12-28T03:52:17Z",
    "archived": false,
    "renamed_to": "vllm-project/vllm-omni",
    "stale": false
@@ -717,7 +717,7 @@
   {
    "repo": "yeufonic/yeufonic",
    "tier": "green",
-   "pushed_at": "2026-12-21T01:54:20Z",
+   "pushed_at": "2026-12-27T21:54:58Z",
    "archived": false,
    "renamed_to": "yeufonic/yeufonic",
    "stale": false
